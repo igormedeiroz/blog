@@ -19,9 +19,11 @@
 
 
   // Executa somente em páginas /p/
-  if (!/^\/p\//i.test(location.pathname)) {
-    return;
-  }
+	const path = location.pathname.replace(/\/+$/, "");
+
+	if (!/^\/p\//i.test(path) && path.toLowerCase() !== "/hobbies") {
+	  return;
+	}
   
   var IDX_KEY = 'pc_index_v3';
   var IDX_TTL = 6 * 60 * 60 * 1000; // 6 horas

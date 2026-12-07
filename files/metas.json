@@ -1,0 +1,362 @@
+
+{
+  "ano": 2027,
+  "categorias": [
+    {
+      "id": "desenvolvimento-pessoal",
+      "nome": "Desenvolvimento pessoal",
+      "icone": "♧",
+      "metas": [
+        {
+          "id": "ler-12-livros",
+          "texto": "Ler 12 livros durante o ano",
+          "como": "Escolhe um livro por mês e reserva 15 a 20 minutos por dia para ler.",
+          "concluida": false
+        },
+        {
+          "id": "nova-competencia",
+          "texto": "Aprender uma nova competência",
+          "como": "Escolhe uma competência concreta e pratica pelo menos duas vezes por semana.",
+          "concluida": false
+        },
+        {
+          "id": "curso-desenvolvimento",
+          "texto": "Fazer um curso de desenvolvimento pessoal ou profissional",
+          "como": "Pesquisa cursos, escolhe um adequado aos teus objetivos e define um horário semanal.",
+          "concluida": false
+        },
+        {
+          "id": "autoestima-confianca",
+          "texto": "Melhorar a autoestima e a autoconfiança",
+          "como": "Regista pequenas conquistas, reconhece os teus progressos e pratica falar contigo de forma positiva.",
+          "concluida": false
+        },
+        {
+          "id": "crescimento-diario",
+          "texto": "Dedicar 30 minutos por dia a algo que contribua para o meu crescimento",
+          "como": "Reserva meia hora diária para ler, estudar, escrever ou desenvolver uma competência.",
+          "concluida": false
+        },
+        {
+          "id": "reduzir-redes-sociais",
+          "texto": "Reduzir o tempo nas redes sociais",
+          "como": "Define um limite diário, desativa notificações e evita o telemóvel nos primeiros e últimos momentos do dia.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "saude-bem-estar",
+      "nome": "Saúde e bem-estar",
+      "icone": "✿",
+      "metas": [
+        {
+          "id": "praticar-exercicio",
+          "texto": "Praticar exercício físico 3 a 4 vezes por semana",
+          "como": "Cria um horário semanal com atividades de que gostes, como caminhar, dançar, nadar ou treinar.",
+          "concluida": false
+        },
+        {
+          "id": "melhorar-alimentacao",
+          "texto": "Melhorar a alimentação",
+          "como": "Planeia refeições equilibradas e aumenta gradualmente o consumo de alimentos frescos.",
+          "concluida": false
+        },
+        {
+          "id": "beber-agua",
+          "texto": "Beber mais água diariamente",
+          "como": "Mantém uma garrafa por perto e estabelece momentos do dia para beber água.",
+          "concluida": false
+        },
+        {
+          "id": "dormir-7-8-horas",
+          "texto": "Dormir entre 7 e 8 horas por noite",
+          "como": "Define uma hora regular para dormir e cria uma rotina tranquila antes de te deitares.",
+          "concluida": false
+        },
+        {
+          "id": "exames-consultas",
+          "texto": "Fazer exames e consultas de rotina",
+          "como": "Organiza as consultas necessárias e agenda-as ao longo do ano.",
+          "concluida": false
+        },
+        {
+          "id": "saude-mental",
+          "texto": "Cuidar da saúde mental",
+          "como": "Reserva momentos para descansar, escrever, refletir ou procurar apoio quando necessário.",
+          "concluida": false
+        },
+        {
+          "id": "tempo-descanso",
+          "texto": "Reservar tempo para descansar",
+          "como": "Marca períodos de descanso na agenda e evita preencher todos os momentos livres.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "financas",
+      "nome": "Finanças",
+      "icone": "♦",
+      "metas": [
+        {
+          "id": "poupanca-emergencia",
+          "texto": "Criar uma poupança de emergência",
+          "como": "Define um valor inicial e transfere uma quantia mensal para uma conta separada.",
+          "concluida": false
+        },
+        {
+          "id": "poupar-mensalmente",
+          "texto": "Poupar uma quantia fixa todos os meses",
+          "como": "Escolhe um valor realista e programa uma transferência no início de cada mês.",
+          "concluida": false
+        },
+        {
+          "id": "reduzir-compras",
+          "texto": "Reduzir compras desnecessárias",
+          "como": "Espera 48 horas antes de compras não essenciais e acompanha os teus gastos.",
+          "concluida": false
+        },
+        {
+          "id": "aprender-investimentos",
+          "texto": "Aprender mais sobre investimentos",
+          "como": "Estuda conceitos básicos, risco, diversificação e produtos financeiros antes de investir.",
+          "concluida": false
+        },
+        {
+          "id": "organizar-orcamento",
+          "texto": "Organizar o orçamento mensal",
+          "como": "Regista rendimentos, despesas fixas, despesas variáveis e poupanças.",
+          "concluida": false
+        },
+        {
+          "id": "aumentar-rendimentos",
+          "texto": "Aumentar os meus rendimentos",
+          "como": "Identifica competências que possas rentabilizar e explora oportunidades adicionais.",
+          "concluida": false
+        },
+        {
+          "id": "valor-poupado-2027",
+          "texto": "Terminar 2027 com uma determinada quantia poupada",
+          "como": "Define um valor final e calcula quanto precisas de poupar por mês.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "carreira-estudos",
+      "nome": "Carreira e estudos",
+      "icone": "✎",
+      "metas": [
+        {
+          "id": "investir-formacao",
+          "texto": "Investir na minha formação",
+          "como": "Escolhe uma área importante para o teu futuro e procura formação relevante.",
+          "concluida": false
+        },
+        {
+          "id": "aprender-lingua",
+          "texto": "Aprender uma nova língua",
+          "como": "Estuda 15 a 20 minutos por dia e pratica a língua semanalmente.",
+          "concluida": false
+        },
+        {
+          "id": "competencias-profissionais",
+          "texto": "Melhorar as minhas competências profissionais",
+          "como": "Identifica duas competências a desenvolver e procura oportunidades para as praticar.",
+          "concluida": false
+        },
+        {
+          "id": "oportunidades-crescimento",
+          "texto": "Procurar novas oportunidades de crescimento",
+          "como": "Pesquisa oportunidades regularmente e conversa com pessoas da tua área.",
+          "concluida": false
+        },
+        {
+          "id": "atualizar-curriculo-linkedin",
+          "texto": "Atualizar o currículo e o LinkedIn",
+          "como": "Revê a experiência, competências, projetos e objetivos profissionais.",
+          "concluida": false
+        },
+        {
+          "id": "objetivo-profissional",
+          "texto": "Alcançar um objetivo profissional importante",
+          "como": "Define um resultado concreto, divide-o em etapas e acompanha o progresso mensalmente.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "familia-relacionamentos",
+      "nome": "Família e relacionamentos",
+      "icone": "♡",
+      "metas": [
+        {
+          "id": "tempo-familia",
+          "texto": "Passar mais tempo de qualidade com a família",
+          "como": "Marca momentos regulares sem distrações, como refeições, passeios ou conversas.",
+          "concluida": false
+        },
+        {
+          "id": "fortalecer-amizades",
+          "texto": "Fortalecer amizades importantes",
+          "como": "Contacta os amigos com regularidade e propõe encontros presenciais.",
+          "concluida": false
+        },
+        {
+          "id": "conhecer-pessoas",
+          "texto": "Conhecer pessoas novas",
+          "como": "Participa em atividades, cursos ou eventos relacionados com os teus interesses.",
+          "concluida": false
+        },
+        {
+          "id": "limites-saudaveis",
+          "texto": "Estabelecer limites saudáveis",
+          "como": "Identifica o que é importante para ti e comunica os teus limites com clareza.",
+          "concluida": false
+        },
+        {
+          "id": "carinho-gratidao",
+          "texto": "Demonstrar mais carinho e gratidão",
+          "como": "Expressa apreço através de palavras, mensagens e pequenos gestos.",
+          "concluida": false
+        },
+        {
+          "id": "afastar-relacoes-negativas",
+          "texto": "Afastar-me de relações que não me fazem bem",
+          "como": "Observa como te sentes nas relações e cria distância quando necessário.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "lazer-experiencias",
+      "nome": "Lazer e experiências",
+      "icone": "✦",
+      "metas": [
+        {
+          "id": "conhecer-tres-lugares",
+          "texto": "Conhecer pelo menos 3 lugares novos",
+          "como": "Escolhe três destinos e planeia uma visita a cada um ao longo do ano.",
+          "concluida": false
+        },
+        {
+          "id": "viagem-especial",
+          "texto": "Fazer uma viagem especial",
+          "como": "Define o destino, estima o orçamento e cria um plano de poupança.",
+          "concluida": false
+        },
+        {
+          "id": "atividades-diferentes",
+          "texto": "Experimentar atividades diferentes",
+          "como": "Faz uma lista de experiências que nunca viveste e experimenta uma por trimestre.",
+          "concluida": false
+        },
+        {
+          "id": "tempo-hobbies",
+          "texto": "Dedicar mais tempo aos meus hobbies",
+          "como": "Reserva um horário semanal para atividades de que gostas.",
+          "concluida": false
+        },
+        {
+          "id": "concertos-espetaculos",
+          "texto": "Ir a concertos, espetáculos ou eventos",
+          "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
+          "concluida": false
+        },
+        {
+          "id": "criar-memorias",
+          "texto": "Criar mais memórias e viver novas experiências",
+          "como": "Regista momentos especiais e procura fazer algo diferente todos os meses.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "organizacao-rotina",
+      "nome": "Organização e rotina",
+      "icone": "▦",
+      "metas": [
+        {
+          "id": "planear-semana",
+          "texto": "Planear a semana todos os domingos",
+          "como": "Reserva 20 minutos ao domingo para rever compromissos e definir prioridades.",
+          "concluida": false
+        },
+        {
+          "id": "organizar-espacos",
+          "texto": "Manter a casa e o espaço de trabalho organizados",
+          "como": "Faz pequenas arrumações diárias e uma organização mais completa semanalmente.",
+          "concluida": false
+        },
+        {
+          "id": "evitar-procrastinacao",
+          "texto": "Evitar deixar tarefas para a última hora",
+          "como": "Divide tarefas grandes em passos pequenos e começa pela primeira ação.",
+          "concluida": false
+        },
+        {
+          "id": "rotina-matinal",
+          "texto": "Criar uma rotina matinal",
+          "como": "Escolhe três hábitos simples para repetir todas as manhãs.",
+          "concluida": false
+        },
+        {
+          "id": "objetivos-mensais",
+          "texto": "Ter objetivos mensais definidos",
+          "como": "No início de cada mês, escolhe prioridades realistas e mensuráveis.",
+          "concluida": false
+        },
+        {
+          "id": "revisao-mensal",
+          "texto": "Fazer uma revisão das minhas metas no final de cada mês",
+          "como": "Reserva um momento mensal para avaliar o que avançou e ajustar o que for necessário.",
+          "concluida": false
+        }
+      ]
+    },
+    {
+      "id": "sonhos-conquistas",
+      "nome": "Sonhos e conquistas pessoais",
+      "icone": "✳",
+      "metas": [
+        {
+          "id": "concretizar-sonho",
+          "texto": "Concretizar um sonho antigo",
+          "como": "Escolhe um sonho, define o primeiro passo e reserva tempo para o concretizar.",
+          "concluida": false
+        },
+        {
+          "id": "comprar-desejo",
+          "texto": "Comprar algo que desejo há muito tempo",
+          "como": "Define o que queres comprar, pesquisa preços e cria uma poupança específica.",
+          "concluida": false
+        },
+        {
+          "id": "independencia-financeira",
+          "texto": "Ter mais independência financeira",
+          "como": "Acompanha despesas, aumenta a poupança e procura formas sustentáveis de aumentar rendimentos.",
+          "concluida": false
+        },
+        {
+          "id": "sair-zona-conforto",
+          "texto": "Sair mais da minha zona de conforto",
+          "como": "Escolhe desafios pequenos e realiza uma experiência nova todos os meses.",
+          "concluida": false
+        },
+        {
+          "id": "fazer-primeira-vez",
+          "texto": "Fazer algo pela primeira vez",
+          "como": "Cria uma lista de primeiras vezes e escolhe uma para experimentar em cada estação.",
+          "concluida": false
+        },
+        {
+          "id": "versao-melhor",
+          "texto": "Tornar-me uma versão melhor de mim",
+          "como": "Define o que isso significa para ti e acompanha pequenas mudanças nos teus hábitos.",
+          "concluida": false
+        }
+      ]
+    }
+  ]
+}

@@ -168,6 +168,24 @@
       "nome": "Lazer e experiências",
       "icone": "✦",
       "metas": [
+	    {
+          "id": "curso-desenho",
+          "texto": "Curso de desenho",
+          "como": "Me inscrever em um curso de desenho por dois meses.",
+          "concluida": false
+        },
+		{
+          "id": "fonte-desenho",
+          "texto": "Fazer uma fonte",
+          "como": "Escrever uma fonte à mão para usar no blog e em outros lugares.",
+          "concluida": false
+        },
+		{
+          "id": "bujo",
+          "texto": "Ter um bujo",
+          "como": "Fazer acompanhamento todas as semanas.",
+          "concluida": false
+        },
         {
           "id": "conhecer-tres-lugares",
           "texto": "Conhecer pelo menos 3 lugares novos",

@@ -9,7 +9,7 @@
       "metas": [
         {
           "id": "ler-12-livros",
-          "texto": "Ler 12 livros durante o ano",
+          "texto": "Ler 20 livros durante o ano",
           "como": "Escolhe um livro por mês e reserva 15 a 20 minutos por dia para ler.",
           "concluida": true
         },
@@ -17,12 +17,6 @@
           "id": "nova-competencia",
           "texto": "Aprender uma nova competência",
           "como": "Escolhe uma competência concreta e pratica pelo menos duas vezes por semana.",
-          "concluida": false
-        },
-        {
-          "id": "curso-desenvolvimento",
-          "texto": "Fazer um curso de desenvolvimento pessoal ou profissional",
-          "como": "Pesquisa cursos, escolhe um adequado aos teus objetivos e define um horário semanal.",
           "concluida": false
         },
         {
@@ -51,12 +45,6 @@
       "icone": "✿",
       "metas": [
         {
-          "id": "praticar-exercicio",
-          "texto": "Praticar exercício físico 3 a 4 vezes por semana",
-          "como": "Cria um horário semanal com atividades de que gostes, como caminhar, dançar, nadar ou treinar.",
-          "concluida": false
-        },
-        {
           "id": "melhorar-alimentacao",
           "texto": "Melhorar a alimentação",
           "como": "Planeia refeições equilibradas e aumenta gradualmente o consumo de alimentos frescos.",
@@ -75,18 +63,6 @@
           "concluida": false
         },
         {
-          "id": "exames-consultas",
-          "texto": "Fazer exames e consultas de rotina",
-          "como": "Organiza as consultas necessárias e agenda-as ao longo do ano.",
-          "concluida": false
-        },
-        {
-          "id": "saude-mental",
-          "texto": "Cuidar da saúde mental",
-          "como": "Reserva momentos para descansar, escrever, refletir ou procurar apoio quando necessário.",
-          "concluida": false
-        },
-        {
           "id": "tempo-descanso",
           "texto": "Reservar tempo para descansar",
           "como": "Marca períodos de descanso na agenda e evita preencher todos os momentos livres.",
@@ -99,18 +75,6 @@
       "nome": "Finanças",
       "icone": "♦",
       "metas": [
-        {
-          "id": "poupanca-emergencia",
-          "texto": "Criar uma poupança de emergência",
-          "como": "Define um valor inicial e transfere uma quantia mensal para uma conta separada.",
-          "concluida": false
-        },
-        {
-          "id": "poupar-mensalmente",
-          "texto": "Poupar uma quantia fixa todos os meses",
-          "como": "Escolhe um valor realista e programa uma transferência no início de cada mês.",
-          "concluida": false
-        },
         {
           "id": "reduzir-compras",
           "texto": "Reduzir compras desnecessárias",
@@ -134,12 +98,6 @@
           "texto": "Aumentar os meus rendimentos",
           "como": "Identifica competências que possas rentabilizar e explora oportunidades adicionais.",
           "concluida": false
-        },
-        {
-          "id": "valor-poupado-2027",
-          "texto": "Terminar 2027 com uma determinada quantia poupada",
-          "como": "Define um valor final e calcula quanto precisas de poupar por mês.",
-          "concluida": false
         }
       ]
     },
@@ -161,27 +119,9 @@
           "concluida": false
         },
         {
-          "id": "competencias-profissionais",
-          "texto": "Melhorar as minhas competências profissionais",
-          "como": "Identifica duas competências a desenvolver e procura oportunidades para as praticar.",
-          "concluida": false
-        },
-        {
           "id": "oportunidades-crescimento",
           "texto": "Procurar novas oportunidades de crescimento",
           "como": "Pesquisa oportunidades regularmente e conversa com pessoas da tua área.",
-          "concluida": false
-        },
-        {
-          "id": "atualizar-curriculo-linkedin",
-          "texto": "Atualizar o currículo e o LinkedIn",
-          "como": "Revê a experiência, competências, projetos e objetivos profissionais.",
-          "concluida": false
-        },
-        {
-          "id": "objetivo-profissional",
-          "texto": "Alcançar um objetivo profissional importante",
-          "como": "Define um resultado concreto, divide-o em etapas e acompanha o progresso mensalmente.",
           "concluida": false
         }
       ]
@@ -220,12 +160,6 @@
           "texto": "Demonstrar mais carinho e gratidão",
           "como": "Expressa apreço através de palavras, mensagens e pequenos gestos.",
           "concluida": false
-        },
-        {
-          "id": "afastar-relacoes-negativas",
-          "texto": "Afastar-me de relações que não me fazem bem",
-          "como": "Observa como te sentes nas relações e cria distância quando necessário.",
-          "concluida": false
         }
       ]
     },
@@ -242,7 +176,7 @@
         },
         {
           "id": "viagem-especial",
-          "texto": "Fazer uma viagem especial",
+          "texto": "Fazer uma viagem sozinho",
           "como": "Define o destino, estima o orçamento e cria um plano de poupança.",
           "concluida": false
         },
@@ -260,14 +194,8 @@
         },
         {
           "id": "concertos-espetaculos",
-          "texto": "Ir a concertos, espetáculos ou eventos",
+          "texto": "Ir a museus, espetáculos ou eventos",
           "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
-          "concluida": false
-        },
-        {
-          "id": "criar-memorias",
-          "texto": "Criar mais memórias e viver novas experiências",
-          "como": "Regista momentos especiais e procura fazer algo diferente todos os meses.",
           "concluida": false
         }
       ]
@@ -333,27 +261,9 @@
           "concluida": false
         },
         {
-          "id": "independencia-financeira",
-          "texto": "Ter mais independência financeira",
-          "como": "Acompanha despesas, aumenta a poupança e procura formas sustentáveis de aumentar rendimentos.",
-          "concluida": false
-        },
-        {
           "id": "sair-zona-conforto",
           "texto": "Sair mais da minha zona de conforto",
           "como": "Escolhe desafios pequenos e realiza uma experiência nova todos os meses.",
-          "concluida": false
-        },
-        {
-          "id": "fazer-primeira-vez",
-          "texto": "Fazer algo pela primeira vez",
-          "como": "Cria uma lista de primeiras vezes e escolhe uma para experimentar em cada estação.",
-          "concluida": false
-        },
-        {
-          "id": "versao-melhor",
-          "texto": "Tornar-me uma versão melhor de mim",
-          "como": "Define o que isso significa para ti e acompanha pequenas mudanças nos teus hábitos.",
           "concluida": false
         }
       ]

@@ -197,6 +197,24 @@
           "texto": "Ir a museus, espetáculos ou eventos",
           "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
           "concluida": false
+        },
+		   {
+          "id": "concretizar-sonho",
+          "texto": "Concretizar um sonho antigo",
+          "como": "Escolhe um sonho, define o primeiro passo e reserva tempo para o concretizar.",
+          "concluida": false
+        },
+        {
+          "id": "comprar-desejo",
+          "texto": "Comprar algo que desejo há muito tempo",
+          "como": "Define o que queres comprar, pesquisa preços e cria uma poupança específica.",
+          "concluida": false
+        },
+        {
+          "id": "sair-zona-conforto",
+          "texto": "Sair mais da minha zona de conforto",
+          "como": "Escolhe desafios pequenos e realiza uma experiência nova todos os meses.",
+          "concluida": false
         }
       ]
     },
@@ -239,31 +257,6 @@
           "id": "revisao-mensal",
           "texto": "Fazer uma revisão das minhas metas no final de cada mês",
           "como": "Reserva um momento mensal para avaliar o que avançou e ajustar o que for necessário.",
-          "concluida": false
-        }
-      ]
-    },
-    {
-      "id": "sonhos-conquistas",
-      "nome": "Sonhos e conquistas pessoais",
-      "icone": "✳",
-      "metas": [
-        {
-          "id": "concretizar-sonho",
-          "texto": "Concretizar um sonho antigo",
-          "como": "Escolhe um sonho, define o primeiro passo e reserva tempo para o concretizar.",
-          "concluida": false
-        },
-        {
-          "id": "comprar-desejo",
-          "texto": "Comprar algo que desejo há muito tempo",
-          "como": "Define o que queres comprar, pesquisa preços e cria uma poupança específica.",
-          "concluida": false
-        },
-        {
-          "id": "sair-zona-conforto",
-          "texto": "Sair mais da minha zona de conforto",
-          "como": "Escolhe desafios pequenos e realiza uma experiência nova todos os meses.",
           "concluida": false
         }
       ]

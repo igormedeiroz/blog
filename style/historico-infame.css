@@ -378,9 +378,14 @@ img.capa-livro{
  
 .tracklist{
 min-width:0;
-  column-count:3;
+  column-count:2;
   column-gap:80px;
   font-size: 11px;
+}
+
+.tracklist-minutes{
+	font-size: 11px;
+	color: #f1f1f1;
 }
  
 .tracklist li{
@@ -393,7 +398,9 @@ min-width:0;
  
 .tracklist li.fav{ font-weight:600; color:var(--cor-titulo); }
 .tracklist li.fav::after{ content:' \2605'; color:var(--acento); }
- 
+
+
+
 @media (max-width:600px){
   .album-review{ flex-direction:column; align-items:center; }
   .album-cover img{ width:100%; max-width:260px; }

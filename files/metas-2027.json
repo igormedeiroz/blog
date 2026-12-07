@@ -11,7 +11,7 @@
           "id": "ler-12-livros",
           "texto": "Ler 12 livros durante o ano",
           "como": "Escolhe um livro por mês e reserva 15 a 20 minutos por dia para ler.",
-          "concluida": false
+          "concluida": true
         },
         {
           "id": "nova-competencia",

@@ -1,0 +1,266 @@
+
+{
+  "hub": {
+    "name": "HUB CRIATIVO",
+    "description": "Arquivo de ideias, prompts, referências e experimentações criativas.",
+    "version": "1.0",
+    "language": "pt-BR",
+    "categories": [
+      {
+        "id": "colagem",
+        "name": "Colagem e experimentação visual",
+        "ideas": [
+          "Fazer colagem com fotografias, recortes e escrever por cima.",
+          "Fazer muitos desenhos bobos e frases profundas.",
+          "Recortar letras e montar uma frase inventada.",
+          "Misturar imagens reais com desenhos feitos por você.",
+          "Fazer uma colagem mínima (2 ou 3 elementos apenas).",
+          "Juntar imagens de revistas diferentes para criar uma nova narrativa.",
+          "Criar um rosto a partir de objetos e palavras.",
+          "Montar uma colagem que represente um sonho ou pesadelo.",
+          "Combinar recortes de natureza com tecnologia.",
+          "Usar apenas palavras recortadas de revistas.",
+          "Fazer uma colagem só em preto e branco.",
+          "Misturar fotos antigas suas com imagens atuais.",
+          "Criar um post com coisas escritas à mão."
+        ]
+      },
+      {
+        "id": "memoria_autoconhecimento",
+        "name": "Cadernos, memória e expressão pessoal",
+        "ideas": [
+          "Caderninho de boas lembranças + desenhos dessas lembranças.",
+          "Autorretrato com luzes.",
+          "Reescrever uma lembrança como se tivesse acontecido com outra pessoa.",
+          "Criar um manifesto de 5 linhas para você mesmo.",
+          "Descrever um lugar sem citar o nome dele.",
+          "Escrever uma carta para o eu de 10 anos atrás.",
+          "Reescrever um sonho de forma poética.",
+          "Descrever uma lembrança como se fosse uma cena de filme."
+        ],
+        "references": [
+          {
+            "name": "Caderninho de boas lembranças + desenhos dessas lembranças",
+            "url": "https://app.notion.com/p/Caderninho-de-boas-lembran-as-desenhos-dessas-lembran-as-2614d719908a80e29eb9f4eccdd49899?pvs=21"
+          }
+        ]
+      },
+      {
+        "id": "escrita",
+        "name": "Escrita criativa e poesia",
+        "ideas": [
+          "Pegar uma frase de jornal ou revista e transformar em poesia.",
+          "Escrever um texto onde cada frase começa com a mesma palavra.",
+          "Imaginar um futuro distante em 100 palavras.",
+          "Reescrever uma música que gosta como se fosse uma história.",
+          "Escrever uma cena só usando cheiros e sons.",
+          "Escrever um diálogo curto entre dois objetos (ex.: uma xícara e uma chave).",
+          "Listar 10 coisas que você viu hoje e conectá-las em um texto.",
+          "Escrever uma carta para o eu de 10 anos atrás.",
+          "Reescrever um sonho que teve de forma poética.",
+          "Descrever uma lembrança como se fosse uma cena de filme.",
+          "Criar um poema com apenas 5 palavras.",
+          "Escrever uma micro-história de 3 frases."
+        ]
+      },
+      {
+        "id": "fotografia",
+        "name": "Fotografia e observação cotidiana",
+        "ideas": [
+          "Foto de algo banal como se fosse arte (uma garrafa, um prego, uma cadeira).",
+          "Fotografar a mesma cena de cima e de baixo.",
+          "Fotografar pessoas sem mostrar o rosto (mãos, costas, silhuetas).",
+          "Uma cor dominante em diferentes lugares.",
+          "O caos da sua mesa ou mochila.",
+          "Alguém em movimento borrado (corrida, dança, caminhada).",
+          "O que você vê da sua janela.",
+          "Coleção de portas, janelas, árvores ou nuvens.",
+          "Autorretrato usando reflexo (espelho, vitrine, vidro de ônibus).",
+          "Contraste entre claro e escuro.",
+          "Um mesmo objeto fotografado em diferentes horários do dia.",
+          "Detalhes de texturas (roupa, madeira, pele, pedra).",
+          "Objetos cotidianos em close extremo.",
+          "Reflexos em espelhos, poças ou vidros.",
+          "Sombras projetadas na parede."
+        ]
+      },
+      {
+        "id": "video",
+        "name": "Vídeo, movimento e cinema cotidiano",
+        "ideas": [
+          "Grave algo do cotidiano como se fosse uma cena de filme.",
+          "Junte vários microclipes de 3 segundos em sequência.",
+          "Filme algo em câmera lenta (água caindo, vento, risada).",
+          "Faça um vídeo de autorretrato sem mostrar o rosto (mãos, pés, silhueta).",
+          "Grave apenas sons e depois edite com imagens fixas.",
+          "Mostre seu processo criativo (mesmo em algo pequeno).",
+          "Capture o movimento das ruas (pessoas, carros, bicicletas).",
+          "Filme 10 segundos de um detalhe que passa despercebido no dia a dia.",
+          "Grave suas mãos fazendo algo (escrevendo, cozinhando, mexendo objetos).",
+          "Faça um timelapse de algo simples (café sendo preparado, sol se pondo)."
+        ]
+      },
+      {
+        "id": "identidade_visual",
+        "name": "Identidade visual e projetos gráficos",
+        "projects": [
+          {
+            "name": "Identidade visual newsletter",
+            "status": "ideia"
+          },
+          {
+            "name": "Identidade visual 0800 sintomas",
+            "status": "ideia"
+          }
+        ],
+        "ideas": [
+          "Criar posts com elementos escritos à mão.",
+          "Experimentar tipografia recortada.",
+          "Criar composições editoriais com fotografias e desenhos.",
+          "Desenvolver linguagens visuais para projetos pessoais."
+        ]
+      },
+      {
+        "id": "inteligencia_artificial",
+        "name": "Criação com inteligência artificial",
+        "ideas": [
+          "Criar imagens com IA.",
+          "Explorar retratos conceituais.",
+          "Criar imagens surreais.",
+          "Misturar referências fotográficas e ilustração.",
+          "Experimentar diferentes direções de arte.",
+          "Desenvolver prompts para reproduzir linguagens visuais."
+        ]
+      }
+    ],
+    "photography_techniques": {
+      "composition_and_perspective": [
+        "Dynamic Tension",
+        "Depth",
+        "Architecture",
+        "Frame within a frame",
+        "Symmetry",
+        "Rule of Thirds",
+        "High Angle"
+      ],
+      "light_and_exposure": [
+        "Lens Flare",
+        "Light Painting",
+        "Bokeh",
+        "Slow Shutter Sync Flash",
+        "Sunset",
+        "Night",
+        "Silhouette"
+      ],
+      "movement": [
+        "Panning",
+        "Hyperlapse",
+        "Harris Shutter",
+        "Water Splash"
+      ],
+      "focus_and_image": [
+        "Shallow DoF",
+        "Double Exposure",
+        "Panorama",
+        "Landscape",
+        "Texture",
+        "Colour",
+        "Black & White"
+      ],
+      "styles_and_subjects": [
+        "Street Photograph",
+        "Portrait",
+        "Self Portrait",
+        "Cinematic",
+        "Product"
+      ]
+    },
+    "creative_generator": {
+      "categories": [
+        {
+          "name": "Colagem",
+          "prompts": [
+            "Crie uma colagem com uma fotografia antiga, três palavras recortadas e um desenho feito à mão.",
+            "Monte um rosto usando apenas objetos, texturas e palavras.",
+            "Crie uma narrativa visual usando recortes de três revistas diferentes."
+          ]
+        },
+        {
+          "name": "Escrita",
+          "prompts": [
+            "Escreva uma carta para um objeto que está na sua casa.",
+            "Descreva seu dia como se fosse um sonho estranho.",
+            "Crie uma micro-história usando cinco palavras aleatórias."
+          ]
+        },
+        {
+          "name": "Fotografia",
+          "prompts": [
+            "Fotografe três objetos banais como se fossem obras de arte.",
+            "Faça uma coleção de sombras encontradas durante o dia.",
+            "Fotografe o mesmo lugar em três horários diferentes."
+          ]
+        },
+        {
+          "name": "Vídeo",
+          "prompts": [
+            "Transforme uma tarefa cotidiana em uma cena cinematográfica.",
+            "Faça uma sequência de cinco clipes de três segundos.",
+            "Crie um vídeo contando uma história apenas com sons e detalhes."
+          ]
+        },
+        {
+          "name": "Desenho",
+          "prompts": [
+            "Desenhe dez coisas sem levantar a caneta do papel.",
+            "Faça um desenho bobo acompanhado de uma frase profunda.",
+            "Transforme uma lembrança em um desenho abstrato."
+          ]
+        },
+        {
+          "name": "Identidade visual",
+          "prompts": [
+            "Crie um cartaz para uma marca que não existe.",
+            "Desenvolva uma identidade visual usando apenas duas cores e uma tipografia.",
+            "Crie uma capa de newsletter como se fosse uma publicação independente."
+          ]
+        },
+        {
+          "name": "IA",
+          "prompts": [
+            "Crie um retrato editorial surreal com iluminação experimental.",
+            "Combine fotografia analógica, desenho manual e estética de arquivo.",
+            "Crie uma cena cotidiana com atmosfera de cinema independente."
+          ]
+        }
+      ]
+    },
+    "workflow": {
+      "add": "Adicionar novas ideias às categorias existentes ou criar categorias.",
+      "develop": "Transformar ideias em briefings, exercícios, roteiros ou prompts.",
+      "references": "Pesquisar referências visuais e estilos.",
+      "create": "Produzir imagens, composições, identidades e experimentações.",
+      "organize": "Transformar ideias em projetos e coleções temáticas."
+    },
+    "metadata": {
+      "statuses": [
+        "ideia",
+        "em desenvolvimento",
+        "em andamento",
+        "concluído",
+        "arquivado"
+      ],
+      "suggested_fields_for_future_ideas": {
+        "id": "identificador único",
+        "title": "nome da ideia",
+        "description": "descrição",
+        "category": "categoria",
+        "status": "estado atual",
+        "references": [],
+        "prompts": [],
+        "notes": [],
+        "created_at": null
+      }
+    }
+  }
+}

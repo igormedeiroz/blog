@@ -8,10 +8,10 @@
       "icone": "♧",
       "metas": [
         {
-          "id": "ler-12-livros",
+          "id": "ler-20-livros",
           "texto": "Ler 20 livros durante o ano",
           "como": "Escolhe um livro por mês e reserva 15 a 20 minutos por dia para ler.",
-          "concluida": true
+          "concluida": false
         },
         {
           "id": "nova-competencia",

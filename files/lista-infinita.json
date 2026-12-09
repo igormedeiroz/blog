@@ -1,4 +1,19 @@
 {
+  "categorias_disponiveis": [
+    "Viagens",
+    "Aventuras",
+    "Saúde e Fitness",
+    "Aprendizagem",
+    "Carreira",
+    "Finanças",
+    "Relacionamentos",
+    "Experiências",
+    "Cultura",
+    "Desenvolvimento Pessoal",
+	"Site",
+    "Outros"
+  ],
+  
   "bucket_list": [
     {
       "id": 1,
@@ -9,17 +24,32 @@
     },
     {
       "id": 2,
-      "titulo": "Aprender a tocar guitarra",
-      "descricao": "Aprender a tocar pelo menos 5 músicas",
-      "categoria": "Aprendizagem",
+      "titulo": "Criar botão de like",
+      "descricao": "Criar o meu próprio sisteminha de likes",
+      "categoria": "Site",
       "concluido": false
     },
     {
       "id": 3,
-      "titulo": "Fazer paraquedismo",
-      "descricao": "Experimentar saltar de paraquedas",
-      "categoria": "Aventuras",
-      "concluido": true
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false
+    },
+    {
+      "id": 4,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false
+    },
+    {
+      "id": 5,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false
     }
+   
   ]
 }

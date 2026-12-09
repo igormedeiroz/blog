@@ -1,3 +1,4 @@
+
 {
   "categorias_disponiveis": [
     "Viagens",
@@ -10,14 +11,14 @@
     "Experiências",
     "Cultura",
     "Desenvolvimento Pessoal",
-	"Site",
+    "Criatividade e Hobbies",
+    "Casa",
+    "Site",
     "Outros"
   ],
-  
   "tags": [
     "101"
   ],
-  
   "bucket_list": [
     {
       "id": 1,
@@ -25,7 +26,7 @@
       "descricao": "Conhecer Tóquio e Quioto",
       "categoria": "Viagens",
       "concluido": false,
-	  "tags": null
+      "tags": ["101"]
     },
     {
       "id": 2,
@@ -33,32 +34,295 @@
       "descricao": "Criar o meu próprio sisteminha de likes",
       "categoria": "Site",
       "concluido": false,
-	  "tags": null
+      "tags": ["101"]
     },
     {
       "id": 3,
-      "titulo": "",
-      "descricao": "",
-      "categoria": "",
+      "titulo": "Comer pelo menos uma fruta por dia durante 30 dias",
+      "descricao": "Criar o hábito de incluir mais frutas na alimentação diária.",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
-	  "tags": null
+      "tags": ["101"]
     },
     {
       "id": 4,
-      "titulo": "",
-      "descricao": "",
-      "categoria": "",
+      "titulo": "Reduzir o consumo de álcool durante 30 dias",
+      "descricao": "Consumir álcool apenas em ocasiões especiais que realmente justifiquem.",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
-	  "tags": null
+      "tags": ["101"]
     },
     {
       "id": 5,
-      "titulo": "",
-      "descricao": "",
-      "categoria": "",
+      "titulo": "Completar uma maratona",
+      "descricao": "Preparar-me fisicamente e completar uma maratona.",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
-	  "tags": null
+      "tags": ["101"]
+    },
+    {
+      "id": 6,
+      "titulo": "Conseguir fazer um split",
+      "descricao": "Desenvolver flexibilidade através de alongamentos e treino regular até conseguir fazer o split.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 7,
+      "titulo": "Aprender a dançar dip/vogue",
+      "descricao": "Aprender os movimentos fundamentais e conseguir executar uma sequência de dança.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 8,
+      "titulo": "Enfrentar uma situação desconfortável por mês durante 3 meses",
+      "descricao": "Procurar intencionalmente situações que me tirem da zona de conforto e enfrentá-las.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 9,
+      "titulo": "Passar 7 dias sem me menosprezar",
+      "descricao": "Praticar uma relação mais gentil comigo mesmo, evitando autodepreciação durante uma semana.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 10,
+      "titulo": "Lançar um projeto simples com potencial de gerar rendimento",
+      "descricao": "Criar e lançar um projeto rentável que não exija demasiado esforço para ser mantido.",
+      "categoria": "Carreira",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 11,
+      "titulo": "Criar um projeto criativo para ganhar dinheiro",
+      "descricao": "Desenvolver um projeto como fotografia ou outro trabalho criativo para gerar algum rendimento extra.",
+      "categoria": "Carreira",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 12,
+      "titulo": "Dar um workshop de colagens e composição",
+      "descricao": "Preparar e realizar um workshop sobre colagem e composição visual.",
+      "categoria": "Carreira",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 13,
+      "titulo": "Automatizar a minha organização financeira",
+      "descricao": "Criar um sistema automático para acompanhar despesas, receitas, poupanças e pagamentos.",
+      "categoria": "Finanças",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 14,
+      "titulo": "Identificar e comunicar os meus limites pessoais",
+      "descricao": "Reconhecer os meus limites e aprender a comunicá-los de forma clara nas relações.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 15,
+      "titulo": "Organizar uma noite de jogos com amigos",
+      "descricao": "Reunir amigos para uma noite de jogos.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 16,
+      "titulo": "Organizar uma noite de filmes temáticos",
+      "descricao": "Escolher um tema, preparar uma seleção de filmes e organizar uma noite de cinema.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 17,
+      "titulo": "Ligar semanalmente a pessoas próximas durante um mês",
+      "descricao": "Criar o hábito de ligar pelo menos uma vez por semana a alguém importante.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 18,
+      "titulo": "Terminar O Caminho do Artista",
+      "descricao": "Completar o livro e os exercícios propostos.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 19,
+      "titulo": "Publicar o meu livro de textos e colagens",
+      "descricao": "Finalizar, organizar e publicar o meu livrinho de textos e colagens.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 20,
+      "titulo": "Pintar um quadro para a sala",
+      "descricao": "Criar uma pintura original para decorar a sala.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 21,
+      "titulo": "Fazer um autorretrato",
+      "descricao": "Criar um autorretrato utilizando uma técnica artística à minha escolha.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 22,
+      "titulo": "Ler o livro do Valter Hugo Mãe que o K. me deu",
+      "descricao": "Ler o livro recebido como presente do K.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 23,
+      "titulo": "Fazer um vlog com recortes do mês",
+      "descricao": "Criar um vídeo mensal reunindo pequenos momentos, imagens e acontecimentos do mês.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 24,
+      "titulo": "Fazer um workshop de lettering",
+      "descricao": "Participar num workshop para aprender técnicas de lettering.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 25,
+      "titulo": "Ler a trilogia completa de O Senhor dos Anéis",
+      "descricao": "Ler os três livros da trilogia.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 26,
+      "titulo": "Criar um álbum de fotografias",
+      "descricao": "Selecionar, organizar e reunir fotografias num álbum físico ou digital.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 27,
+      "titulo": "Criar um stop-motion",
+      "descricao": "Produzir um pequeno filme utilizando a técnica de stop-motion.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 28,
+      "titulo": "Recriar uma fotografia famosa",
+      "descricao": "Escolher uma fotografia icónica e recriá-la com uma interpretação própria.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 29,
+      "titulo": "Criar uma fonte manuscrita própria",
+      "descricao": "Desenvolver uma tipografia baseada na minha própria caligrafia para utilizar nos meus projetos.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 30,
+      "titulo": "Ler 50% dos meus livros físicos",
+      "descricao": "Ler metade dos livros que tenho atualmente na minha biblioteca física.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 31,
+      "titulo": "Fazer pelo menos uma viagem por ano",
+      "descricao": "Viajar sozinho ou com a Adele pelo menos uma vez por ano.",
+      "categoria": "Viagens",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 32,
+      "titulo": "Comer comida italiana em Itália",
+      "descricao": "Viajar até Itália e experimentar uma refeição tradicional italiana.",
+      "categoria": "Viagens",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 33,
+      "titulo": "Visitar o Gio",
+      "descricao": "Organizar uma visita ao Gio.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 34,
+      "titulo": "Planear e instalar uma cozinha nova",
+      "descricao": "Definir o projeto, orçamento e realizar a renovação da cozinha.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 35,
+      "titulo": "Começar uma coleção de peças de cerâmica",
+      "descricao": "Escolher e adquirir peças de cerâmica especiais para construir uma coleção pessoal.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 36,
+      "titulo": "Ir a um festival de música",
+      "descricao": "Escolher um festival e participar no evento.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 37,
+      "titulo": "Descobrir o meu tipo sanguíneo",
+      "descricao": "Consultar um registo de saúde ou realizar uma análise para descobrir o meu tipo sanguíneo.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 38,
+      "titulo": "Fazer uma receita guardada nos favoritos",
+      "descricao": "Escolher uma receita da minha lista de favoritos e prepará-la.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": ["101"]
     }
-   
   ]
 }

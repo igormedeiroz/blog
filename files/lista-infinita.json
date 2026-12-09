@@ -14,41 +14,50 @@
     "Outros"
   ],
   
+  "tags": [
+    "101"
+  ],
+  
   "bucket_list": [
     {
       "id": 1,
       "titulo": "Viajar para o Japão",
       "descricao": "Conhecer Tóquio e Quioto",
       "categoria": "Viagens",
-      "concluido": false
+      "concluido": false,
+	  "tags": null
     },
     {
       "id": 2,
       "titulo": "Criar botão de like",
       "descricao": "Criar o meu próprio sisteminha de likes",
       "categoria": "Site",
-      "concluido": false
+      "concluido": false,
+	  "tags": null
     },
     {
       "id": 3,
       "titulo": "",
       "descricao": "",
       "categoria": "",
-      "concluido": false
+      "concluido": false,
+	  "tags": null
     },
     {
       "id": 4,
       "titulo": "",
       "descricao": "",
       "categoria": "",
-      "concluido": false
+      "concluido": false,
+	  "tags": null
     },
     {
       "id": 5,
       "titulo": "",
       "descricao": "",
       "categoria": "",
-      "concluido": false
+      "concluido": false,
+	  "tags": null
     }
    
   ]

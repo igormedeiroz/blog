@@ -1,0 +1,25 @@
+{
+  "bucket_list": [
+    {
+      "id": 1,
+      "titulo": "Viajar para o Japão",
+      "descricao": "Conhecer Tóquio e Quioto",
+      "categoria": "Viagens",
+      "concluido": false
+    },
+    {
+      "id": 2,
+      "titulo": "Aprender a tocar guitarra",
+      "descricao": "Aprender a tocar pelo menos 5 músicas",
+      "categoria": "Aprendizagem",
+      "concluido": false
+    },
+    {
+      "id": 3,
+      "titulo": "Fazer paraquedismo",
+      "descricao": "Experimentar saltar de paraquedas",
+      "categoria": "Aventuras",
+      "concluido": true
+    }
+  ]
+}

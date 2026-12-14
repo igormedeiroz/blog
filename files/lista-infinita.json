@@ -23,7 +23,7 @@
       "id": 1,
       "titulo": "Viajar para o Japão",
       "descricao": "Conhecer Tóquio e Quioto",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": []
     },
@@ -263,7 +263,7 @@
       "id": 31,
       "titulo": "Fazer pelo menos uma viagem por ano",
       "descricao": "Viajar sozinho ou com a Adele pelo menos uma vez por ano.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
@@ -271,7 +271,7 @@
       "id": 32,
       "titulo": "Comer comida italiana em Itália",
       "descricao": "Viajar até Itália e experimentar uma refeição tradicional italiana.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
@@ -335,7 +335,7 @@
       "id": 40,
       "titulo": "Fazer uma road trip com amigos",
       "descricao": "Organizar uma viagem de carro com amigos, explorando diferentes lugares pelo caminho.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
@@ -343,7 +343,7 @@
       "id": 41,
       "titulo": "Passar um fim de semana numa cabana isolada",
       "descricao": "Passar um fim de semana numa cabana rodeada pela natureza, longe da rotina.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
@@ -359,7 +359,7 @@
       "id": 43,
       "titulo": "Fazer o Caminho de Santiago",
       "descricao": "Percorrer uma das rotas do Caminho de Santiago a pé.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
@@ -511,7 +511,7 @@
       "id": 62,
       "titulo": "Visitar um mercado noturno na Tailândia",
       "descricao": "Explorar um mercado noturno tradicional, experimentar comida de rua, descobrir produtos locais e conhecer a cultura tailandesa.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": []
     },
@@ -527,7 +527,7 @@
       "id": 64,
       "titulo": "Fazer um voo de balão sobre a Capadócia",
       "descricao": "Sobrevoar as paisagens rochosas da Capadócia num balão de ar quente, preferencialmente ao nascer do sol.",
-      "categoria": "Viagens",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": []
     },

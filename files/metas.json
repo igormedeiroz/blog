@@ -278,6 +278,62 @@
           "concluida": false
         }
       ]
-    }
+    },
+	{
+	  "id": "projetos-criativos-autorais",
+	  "nome": "Projetos criativos e autorais",
+	  "icone": "✧",
+	  "metas": [
+		{
+		  "id": "criar-canal-youtube",
+		  "texto": "Criar um canal no YouTube",
+		  "como": "Define o conceito do canal, escolhe uma identidade visual, prepara uma apresentação e cria os primeiros conteúdos.",
+		  "concluida": false
+		},
+		{
+		  "id": "publicar-videos",
+		  "texto": "Publicar os primeiros vídeos no YouTube",
+		  "como": "Começa com vídeos simples sobre temas que gostas. Experimenta diferentes formatos e procura uma frequência de publicação sustentável.",
+		  "concluida": false
+		},
+		{
+		  "id": "retomar-newsletter",
+		  "texto": "Retomar a escrita da newsletter",
+		  "como": "Recupera o hábito de escrever, define os temas da publicação e prepara uma primeira edição para marcar o regresso.",
+		  "concluida": false
+		},
+		{
+		  "id": "publicar-newsletter",
+		  "texto": "Publicar pelo menos 6 edições da newsletter",
+		  "como": "Estabelece uma periodicidade realista e reserva momentos específicos para escrever, editar e enviar cada edição.",
+		  "concluida": false
+		},
+		{
+		  "id": "desenvolver-livro-autoral",
+		  "texto": "Desenvolver um livro de poemas, textos e colagens",
+		  "como": "Reúne os teus trabalhos, experimenta combinações entre texto e imagem e começa a construir uma identidade visual e narrativa para o livro.",
+		  "concluida": false
+		},
+		{
+		  "id": "publicar-livro-autoral",
+		  "texto": "Publicar o meu livro",
+		  "como": "Finaliza os conteúdos, prepara a paginação, pesquisa possibilidades de edição e impressão e define uma estratégia de publicação.",
+		  "concluida": false
+		},
+		{
+		  "id": "criar-workshops-artisticos",
+		  "texto": "Desenvolver propostas de workshops artísticos",
+		  "como": "Explora temas como escrita criativa, poesia, colagem e expressão visual. Define objetivos, materiais, duração e estrutura de cada experiência.",
+		  "concluida": false
+		},
+		{
+		  "id": "realizar-workshops",
+		  "texto": "Realizar os primeiros workshops artísticos",
+		  "como": "Organiza uma primeira sessão experimental, escolhe um espaço, prepara os materiais e recolhe opiniões dos participantes.",
+		  "concluida": false
+		}
+	  ]
+	}
+
   ]
 }

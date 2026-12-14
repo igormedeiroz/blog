@@ -1,8 +1,7 @@
 
 {
   "categorias_disponiveis": [
-    "Viagens",
-    "Aventuras",
+    "Viagens e Aventuras",
     "Saúde e Fitness",
     "Aprendizagem",
     "Carreira",
@@ -26,7 +25,7 @@
       "descricao": "Conhecer Tóquio e Quioto",
       "categoria": "Viagens",
       "concluido": false,
-      "tags": ["101"]
+      "tags": []
     },
     {
       "id": 2,
@@ -190,8 +189,8 @@
     },
     {
       "id": 22,
-      "titulo": "Ler o livro do Valter Hugo Mãe que o K. me deu",
-      "descricao": "Ler o livro recebido como presente do K.",
+      "titulo": "Ler o livro do Valter Hugo Mãe que o Kivi me deu",
+      "descricao": "Ler o livro recebido como presente do Kivi",
       "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
@@ -368,7 +367,7 @@
       "id": 44,
       "titulo": "Experimentar escalada",
       "descricao": "Experimentar escalada numa parede artificial ou numa formação natural com acompanhamento adequado.",
-      "categoria": "Aventuras",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
@@ -534,7 +533,7 @@
     },
     {
       "id": 65,
-      "titulo": "Fazer um workshop de fabrico de joias",
+      "titulo": "Fazer um workshop de fabricação de joias",
       "descricao": "Participar num workshop para aprender técnicas de joalharia e produzir uma peça original.",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
@@ -555,6 +554,14 @@
       "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
       "tags": []
+    },
+    {
+      "id": 67,
+      "titulo": "Treinar maquiagem 30 vezes",
+      "descricao": "",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
     }
   ]
 }

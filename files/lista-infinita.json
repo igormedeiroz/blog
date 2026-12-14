@@ -326,252 +326,235 @@
     },
     {
       "id": 39,
-      "titulo": "Ver o nascer do sol de alguma praia em Gaia",
-      "descricao": "",
+      "titulo": "Ver o nascer do sol numa praia de Gaia",
+      "descricao": "Assistir ao nascer do sol numa praia de Vila Nova de Gaia.",
       "categoria": "Experiências",
       "concluido": false,
       "tags": ["101"]
     },
     {
       "id": 40,
-      "titulo": "Road trip com amigos",
-      "descricao": "",
-      "categoria": "Experiências",
-      "concluido": false,
-      "tags": ["101"]
-    },
-    {
-      "id": 40,
-      "titulo": "Passar um final de semana numa cabana isolada",
-      "descricao": "",
+      "titulo": "Fazer uma road trip com amigos",
+      "descricao": "Organizar uma viagem de carro com amigos, explorando diferentes lugares pelo caminho.",
       "categoria": "Viagens",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
+    {
+      "id": 41,
+      "titulo": "Passar um fim de semana numa cabana isolada",
+      "descricao": "Passar um fim de semana numa cabana rodeada pela natureza, longe da rotina.",
+      "categoria": "Viagens",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 42,
       "titulo": "Criar uma tradição anual",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Criar uma atividade ou ritual especial para repetir todos os anos.",
+      "categoria": "Relacionamentos",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Caminho de Santiago",
-      "descricao": "",
+    {
+      "id": 43,
+      "titulo": "Fazer o Caminho de Santiago",
+      "descricao": "Percorrer uma das rotas do Caminho de Santiago a pé.",
       "categoria": "Viagens",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
+    {
+      "id": 44,
       "titulo": "Experimentar escalada",
-      "descricao": "",
+      "descricao": "Experimentar escalada numa parede artificial ou numa formação natural com acompanhamento adequado.",
+      "categoria": "Aventuras",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 45,
+      "titulo": "Comprar flores",
+      "descricao": "Comprar flores frescas para oferecer a mim mesmo ou decorar a casa.",
       "categoria": "Experiências",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Comprar flores",
-      "descricao": "",
-      "categoria": "",
-      "concluido": false,
-      "tags": ["101"]
-    },
-	{
-      "id": ,
+    {
+      "id": 46,
       "titulo": "Passar um dia a fingir que sou turista na minha própria cidade",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Explorar a minha cidade como se fosse a primeira visita, conhecendo lugares e experimentando atividades novas.",
+      "categoria": "Experiências",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Fazer uma aula de pole dance.",
-      "descricao": "",
-      "categoria": "",
+    {
+      "id": 47,
+      "titulo": "Fazer uma aula de pole dance",
+      "descricao": "Participar numa aula de pole dance e aprender os movimentos básicos.",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Ir no museu do Serralves",
-      "descricao": "",
-      "categoria": "",
+    {
+      "id": 48,
+      "titulo": "Visitar o Museu de Serralves",
+      "descricao": "Visitar o Museu de Arte Contemporânea de Serralves e explorar as suas exposições e jardins.",
+      "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
+    {
+      "id": 49,
       "titulo": "Doar sangue",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Tornar-me dador de sangue, cumprindo os critérios de elegibilidade.",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
+    {
+      "id": 50,
       "titulo": "Criar uma caixa de memórias",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Reunir fotografias, cartas, bilhetes e pequenos objetos que representem momentos importantes da minha vida.",
+      "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
+    {
+      "id": 51,
       "titulo": "Terminar todas as temporadas de Desperate Housewives",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Ver todas as temporadas da série Desperate Housewives.",
+      "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
+    {
+      "id": 52,
       "titulo": "Ir a uma rave de música eletrónica",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Participar numa rave e viver a experiência de música eletrónica e dança.",
+      "categoria": "Experiências",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Participar numa aula de pintura.",
-      "descricao": "",
-      "categoria": "",
+    {
+      "id": 53,
+      "titulo": "Participar numa aula de pintura",
+      "descricao": "Experimentar uma aula de pintura e explorar diferentes técnicas artísticas.",
+      "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Montar um álbum de fotos",
-      "descricao": "",
-      "categoria": "",
+    {
+      "id": 54,
+      "titulo": "Fazer uma tatuagem da Adele",
+      "descricao": "Fazer uma tatuagem inspirada na Adele ou que represente algo relacionado com ela.",
+      "categoria": "Experiências",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Uma tatuagem da adele.",
-      "descricao": "",
-      "categoria": "",
+    {
+      "id": 55,
+      "titulo": "Fazer um novo furo na orelha",
+      "descricao": "Fazer um novo piercing na orelha.",
+      "categoria": "Experiências",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Fazer um novo furo na orelha.",
-      "descricao": "",
-      "categoria": "",
+    {
+      "id": 56,
+      "titulo": "Fazer uma maratona de Sex and the City e The Carrie Diaries",
+      "descricao": "Ver episódios das duas séries numa sessão de maratona.",
+      "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": ,
-      "titulo": "Fazer uma maratona Sex and the city e The Carrie Diaries",
-      "descricao": "",
-      "categoria": "",
-      "concluido": false,
-      "tags": ["101"]
-    },
-	{
-      "id": ,
-      "titulo": "Doar sangue",
-      "descricao": "",
-      "categoria": "",
-      "concluido": false,
-      "tags": ["101"]
-    },
-	{
-      "id": ,
+    {
+      "id": 57,
       "titulo": "Saltar de paraquedas",
-      "descricao": "",
-      "categoria": "",
+      "descricao": "Experimentar um salto de paraquedas acompanhado por profissionais.",
+      "categoria": "Aventuras",
       "concluido": false,
-      "tags": [""]
+      "tags": []
     },
-	{
-    "id": ,
-    "titulo": "Fazer uma caminhada noturna numa montanha com guia",
-    "descricao": "Explorar uma montanha durante a noite, acompanhado por um guia, e observar a paisagem e o céu estrelado.",
-    "categoria": "Aventura e natureza",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Passar um dia inteiro a viver como se estivesse nos anos 2000",
-    "descricao": "Recriar a estética, a música, a tecnologia, a moda e os hábitos dos anos 2000 durante um dia inteiro.",
-    "categoria": "Experiências e nostalgia",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Fazer um retiro de silêncio de três dias",
-    "descricao": "Passar três dias num ambiente tranquilo, sem conversas, redes sociais ou distrações, dedicando tempo à introspeção.",
-    "categoria": "Bem-estar e autoconhecimento",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Passar 24 horas a cumprir desafios sorteados de um frasco",
-    "descricao": "Preparar vários desafios criativos e inesperados num frasco e cumprir os que forem sorteados ao longo de 24 horas.",
-    "categoria": "Diversão e aventura",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Visitar um mercado noturno na Tailândia",
-    "descricao": "Explorar um mercado noturno tradicional, experimentar comida de rua, descobrir produtos locais e conhecer a cultura tailandesa.",
-    "categoria": "Viagens e cultura",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Assistir a uma cerimónia tradicional de dança africana",
-    "descricao": "Assistir a uma apresentação de dança tradicional africana, explorando a música, os movimentos e o seu significado cultural.",
-    "categoria": "Arte e cultura",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Fazer um voo de balão sobre a Capadócia",
-    "descricao": "Sobrevoar as paisagens rochosas da Capadócia num balão de ar quente, preferencialmente ao nascer do sol.",
-    "categoria": "Viagens e aventura",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Fazer um workshop de fabrico de joias",
-    "descricao": "Participar num workshop para aprender técnicas de joalharia e produzir uma peça original.",
-    "categoria": "Arte e criatividade",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Aprender a fazer vitrais",
-    "descricao": "Aprender técnicas de corte, composição e montagem de vidro colorido para criar uma peça artística em vitral.",
-    "categoria": "Arte e criatividade",
-    "concluido": false,
-    "tags": []
-  },
-  {
-    "id": ,
-    "titulo": "Escrever uma autobiografia",
-    "descricao": "Escrever a história da minha vida, reunindo memórias, experiências, pessoas importantes, conquistas e momentos marcantes.",
-    "categoria": "Desenvolvimento pessoal",
-    "concluido": false,
-    "tags": []
-  }
+    {
+      "id": 58,
+      "titulo": "Fazer uma caminhada noturna numa montanha com guia",
+      "descricao": "Explorar uma montanha durante a noite, acompanhado por um guia, e observar a paisagem e o céu estrelado.",
+      "categoria": "Aventuras",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 59,
+      "titulo": "Passar um dia inteiro a viver como se estivesse nos anos 2000",
+      "descricao": "Recriar a estética, a música, a tecnologia, a moda e os hábitos dos anos 2000 durante um dia inteiro.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 60,
+      "titulo": "Fazer um retiro de silêncio de três dias",
+      "descricao": "Passar três dias num ambiente tranquilo, sem conversas, redes sociais ou distrações, dedicando tempo à introspeção.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 61,
+      "titulo": "Passar 24 horas a cumprir desafios sorteados de um frasco",
+      "descricao": "Preparar vários desafios criativos e inesperados num frasco e cumprir os que forem sorteados ao longo de 24 horas.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 62,
+      "titulo": "Visitar um mercado noturno na Tailândia",
+      "descricao": "Explorar um mercado noturno tradicional, experimentar comida de rua, descobrir produtos locais e conhecer a cultura tailandesa.",
+      "categoria": "Viagens",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 63,
+      "titulo": "Assistir a uma cerimónia tradicional de dança africana",
+      "descricao": "Assistir a uma apresentação de dança tradicional africana, explorando a música, os movimentos e o seu significado cultural.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 64,
+      "titulo": "Fazer um voo de balão sobre a Capadócia",
+      "descricao": "Sobrevoar as paisagens rochosas da Capadócia num balão de ar quente, preferencialmente ao nascer do sol.",
+      "categoria": "Viagens",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 65,
+      "titulo": "Fazer um workshop de fabrico de joias",
+      "descricao": "Participar num workshop para aprender técnicas de joalharia e produzir uma peça original.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 66,
+      "titulo": "Aprender a fazer vitrais",
+      "descricao": "Aprender técnicas de corte, composição e montagem de vidro colorido para criar uma peça artística em vitral.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 67,
+      "titulo": "Escrever uma autobiografia",
+      "descricao": "Escrever a história da minha vida, reunindo memórias, experiências, pessoas importantes, conquistas e momentos marcantes.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
+    }
   ]
 }
-

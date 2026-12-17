@@ -562,6 +562,14 @@
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
+    },
+    {
+      "id": 68,
+      "titulo": "Fazer 6 meses de aulas de autodefesa",
+      "descricao": "",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": ["101"]
     }
   ]
 }

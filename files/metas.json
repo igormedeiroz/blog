@@ -9,20 +9,8 @@
       "metas": [
         {
           "id": "ler-20-livros",
-          "texto": "Ler 20 livros durante o ano",
-          "como": "Escolhe um livro por mês e reserva 15 a 20 minutos por dia para ler.",
-          "concluida": false
-        },
-        {
-          "id": "nova-competencia",
-          "texto": "Aprender uma nova competência",
-          "como": "Escolhe uma competência concreta e pratica pelo menos duas vezes por semana.",
-          "concluida": false
-        },
-        {
-          "id": "autoestima-confianca",
-          "texto": "Melhorar a autoestima e a autoconfiança",
-          "como": "Regista pequenas conquistas, reconhece os teus progressos e pratica falar contigo de forma positiva.",
+          "texto": "Ler 20 livros físicos da estante",
+          "como": "",
           "concluida": false
         },
         {
@@ -33,7 +21,7 @@
         },
         {
           "id": "reduzir-redes-sociais",
-          "texto": "Reduzir o tempo nas redes sociais",
+          "texto": "Consumir menos conteúdo na internet",
           "como": "Define um limite diário, desativa notificações e evita o telemóvel nos primeiros e últimos momentos do dia.",
           "concluida": false
         }
@@ -89,7 +77,7 @@
         },
         {
           "id": "organizar-orcamento",
-          "texto": "Organizar o orçamento mensal",
+          "texto": "Criar app para organizar o orçamento mensal",
           "como": "Regista rendimentos, despesas fixas, despesas variáveis e poupanças.",
           "concluida": false
         },
@@ -108,19 +96,19 @@
       "metas": [
         {
           "id": "investir-formacao",
-          "texto": "Investir na minha formação",
+          "texto": "Investir na minha formação na área de TI",
           "como": "Escolhe uma área importante para o teu futuro e procura formação relevante.",
           "concluida": false
         },
         {
           "id": "aprender-lingua",
-          "texto": "Aprender uma nova língua",
+          "texto": "Continuar praticando espanhol diariamente",
           "como": "Estuda 15 a 20 minutos por dia e pratica a língua semanalmente.",
           "concluida": false
         },
         {
           "id": "oportunidades-crescimento",
-          "texto": "Procurar novas oportunidades de crescimento",
+          "texto": "Procurar novas formas de fazer dinheiro artisticamente",
           "como": "Pesquisa oportunidades regularmente e conversa com pessoas da tua área.",
           "concluida": false
         }
@@ -133,14 +121,8 @@
       "metas": [
         {
           "id": "tempo-familia",
-          "texto": "Passar mais tempo de qualidade com a família",
+          "texto": "Ligar mais vezes para a família e amigos",
           "como": "Marca momentos regulares sem distrações, como refeições, passeios ou conversas.",
-          "concluida": false
-        },
-        {
-          "id": "fortalecer-amizades",
-          "texto": "Fortalecer amizades importantes",
-          "como": "Contacta os amigos com regularidade e propõe encontros presenciais.",
           "concluida": false
         },
         {
@@ -182,14 +164,8 @@
         },
 		{
           "id": "bujo",
-          "texto": "Ter um bujo",
+          "texto": "Ter um bujo mensal",
           "como": "Fazer acompanhamento todas as semanas.",
-          "concluida": false
-        },
-        {
-          "id": "conhecer-tres-lugares",
-          "texto": "Conhecer pelo menos 3 lugares novos",
-          "como": "Escolhe três destinos e planeia uma visita a cada um ao longo do ano.",
           "concluida": false
         },
         {
@@ -212,11 +188,17 @@
         },
         {
           "id": "concertos-espetaculos",
-          "texto": "Ir a museus, espetáculos ou eventos",
+          "texto": "Ir no primavera sound",
           "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
           "concluida": false
         },
-		   {
+		{
+          "id": "concertos-espetaculos",
+          "texto": "Ir em 12 concertos ou museus",
+          "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
+          "concluida": false
+        },
+		{
           "id": "concretizar-sonho",
           "texto": "Concretizar um sonho antigo",
           "como": "Escolhe um sonho, define o primeiro passo e reserva tempo para o concretizar.",

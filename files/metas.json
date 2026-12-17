@@ -277,6 +277,15 @@
             {"id": "desenho-concluir", "texto": "Frequentar e concluir os dois meses de curso", "concluida": false}
           ]
         },
+		{
+          "id": "fazer-coreo",
+          "texto": "Fazer uma coreo",
+          "como": "",
+          "concluida": false,
+          "etapas": [
+             {"id": "desenho-concluir", "texto": "Sentar um dia e fazer uma coreo", "concluida": false}
+          ]
+        },
         {
           "id": "fonte-desenho",
           "texto": "Fazer uma fonte",

@@ -10,20 +10,39 @@
         {
           "id": "ler-20-livros",
           "texto": "Ler 20 livros físicos da estante",
-          "como": "",
-          "concluida": false
+          "como": "Reserva momentos de leitura e acompanha os livros terminados.",
+          "concluida": false,
+          "etapas": [
+            {"id": "ler-20-selecionar", "texto": "Escolher os 20 livros da estante", "concluida": false},
+            {"id": "ler-20-organizar", "texto": "Criar uma lista de leitura", "concluida": false},
+            {"id": "ler-20-ritmo", "texto": "Estabelecer uma meta de leitura mensal", "concluida": false},
+            {"id": "ler-20-registar", "texto": "Registar cada livro terminado", "concluida": false},
+            {"id": "ler-20-concluir", "texto": "Terminar os 20 livros", "concluida": false}
+          ]
         },
         {
           "id": "crescimento-diario",
           "texto": "Dedicar 30 minutos por dia a algo que contribua para o meu crescimento",
           "como": "Reserva meia hora diária para ler, estudar, escrever ou desenvolver uma competência.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "crescimento-escolher", "texto": "Escolher atividades que contribuam para o meu crescimento", "concluida": false},
+            {"id": "crescimento-horario", "texto": "Definir um horário diário", "concluida": false},
+            {"id": "crescimento-ambiente", "texto": "Preparar um espaço livre de distrações", "concluida": false},
+            {"id": "crescimento-praticar", "texto": "Manter a prática durante o ano", "concluida": false}
+          ]
         },
         {
           "id": "reduzir-redes-sociais",
           "texto": "Consumir menos conteúdo na internet",
-          "como": "Define um limite diário, desativa notificações e evita o telemóvel nos primeiros e últimos momentos do dia.",
-          "concluida": false
+          "como": "Define limites de utilização, reduz notificações e escolhe melhor os conteúdos que consomes.",
+          "concluida": false,
+          "etapas": [
+            {"id": "redes-analisar", "texto": "Verificar o tempo diário passado nas redes sociais", "concluida": false},
+            {"id": "redes-limites", "texto": "Definir limites de utilização", "concluida": false},
+            {"id": "redes-notificacoes", "texto": "Desativar notificações desnecessárias", "concluida": false},
+            {"id": "redes-substituir", "texto": "Substituir parte do tempo online por leitura ou atividades criativas", "concluida": false}
+          ]
         }
       ]
     },
@@ -36,25 +55,48 @@
           "id": "melhorar-alimentacao",
           "texto": "Melhorar a alimentação",
           "como": "Planeia refeições equilibradas e aumenta gradualmente o consumo de alimentos frescos.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "alimentacao-analisar", "texto": "Avaliar os meus hábitos alimentares atuais", "concluida": false},
+            {"id": "alimentacao-planear", "texto": "Organizar refeições semanais", "concluida": false},
+            {"id": "alimentacao-receitas", "texto": "Experimentar receitas novas e equilibradas", "concluida": false},
+            {"id": "alimentacao-consistencia", "texto": "Manter hábitos alimentares mais equilibrados", "concluida": false}
+          ]
         },
         {
           "id": "beber-agua",
           "texto": "Beber mais água diariamente",
           "como": "Mantém uma garrafa por perto e estabelece momentos do dia para beber água.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "agua-garrafa", "texto": "Escolher uma garrafa reutilizável", "concluida": false},
+            {"id": "agua-rotina", "texto": "Criar momentos de hidratação ao longo do dia", "concluida": false},
+            {"id": "agua-acompanhar", "texto": "Acompanhar a regularidade do hábito", "concluida": false}
+          ]
         },
         {
           "id": "dormir-7-8-horas",
           "texto": "Dormir entre 7 e 8 horas por noite",
           "como": "Define uma hora regular para dormir e cria uma rotina tranquila antes de te deitares.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "sono-horario", "texto": "Definir horários regulares para dormir e acordar", "concluida": false},
+            {"id": "sono-rotina", "texto": "Criar uma rotina antes de dormir", "concluida": false},
+            {"id": "sono-desligar", "texto": "Reduzir a utilização de ecrãs antes de dormir", "concluida": false},
+            {"id": "sono-acompanhar", "texto": "Acompanhar a qualidade e duração do sono", "concluida": false}
+          ]
         },
         {
           "id": "tempo-descanso",
           "texto": "Reservar tempo para descansar",
           "como": "Marca períodos de descanso na agenda e evita preencher todos os momentos livres.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "descanso-identificar", "texto": "Identificar atividades que me ajudam a descansar", "concluida": false},
+            {"id": "descanso-agenda", "texto": "Reservar momentos de descanso na agenda", "concluida": false},
+            {"id": "descanso-pausas", "texto": "Fazer pausas durante os dias de trabalho", "concluida": false},
+            {"id": "descanso-lazer", "texto": "Ter momentos de lazer sem obrigações", "concluida": false}
+          ]
         }
       ]
     },
@@ -67,25 +109,52 @@
           "id": "reduzir-compras",
           "texto": "Reduzir compras desnecessárias",
           "como": "Espera 48 horas antes de compras não essenciais e acompanha os teus gastos.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "compras-analisar", "texto": "Analisar os meus hábitos de consumo", "concluida": false},
+            {"id": "compras-lista", "texto": "Identificar despesas e compras desnecessárias", "concluida": false},
+            {"id": "compras-regra", "texto": "Aplicar a regra das 48 horas antes de comprar", "concluida": false},
+            {"id": "compras-rever", "texto": "Rever os gastos no final de cada mês", "concluida": false}
+          ]
         },
         {
           "id": "aprender-investimentos",
           "texto": "Aprender mais sobre investimentos",
           "como": "Estuda conceitos básicos, risco, diversificação e produtos financeiros antes de investir.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "investimentos-fundamentos", "texto": "Estudar os conceitos básicos de investimento", "concluida": false},
+            {"id": "investimentos-risco", "texto": "Aprender sobre risco e diversificação", "concluida": false},
+            {"id": "investimentos-produtos", "texto": "Conhecer diferentes tipos de produtos financeiros", "concluida": false},
+            {"id": "investimentos-plano", "texto": "Criar um plano pessoal de aprendizagem", "concluida": false}
+          ]
         },
         {
           "id": "organizar-orcamento",
           "texto": "Criar app para organizar o orçamento mensal",
-          "como": "Regista rendimentos, despesas fixas, despesas variáveis e poupanças.",
-          "concluida": false
+          "como": "Desenvolve uma aplicação para registar rendimentos, despesas fixas, despesas variáveis e poupanças.",
+          "concluida": false,
+          "etapas": [
+            {"id": "orcamento-requisitos", "texto": "Definir as funcionalidades principais da aplicação", "concluida": false},
+            {"id": "orcamento-esboco", "texto": "Desenhar a estrutura e as interfaces", "concluida": false},
+            {"id": "orcamento-desenvolver", "texto": "Desenvolver o registo de rendimentos e despesas", "concluida": false},
+            {"id": "orcamento-funcionalidades", "texto": "Implementar categorias e resumos mensais", "concluida": false},
+            {"id": "orcamento-testar", "texto": "Testar a aplicação com os meus próprios dados", "concluida": false},
+            {"id": "orcamento-finalizar", "texto": "Finalizar e começar a utilizar a aplicação", "concluida": false}
+          ]
         },
         {
           "id": "aumentar-rendimentos",
           "texto": "Aumentar os meus rendimentos",
           "como": "Identifica competências que possas rentabilizar e explora oportunidades adicionais.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "rendimentos-competencias", "texto": "Identificar competências que posso rentabilizar", "concluida": false},
+            {"id": "rendimentos-ideias", "texto": "Pesquisar possibilidades de rendimento adicional", "concluida": false},
+            {"id": "rendimentos-proposta", "texto": "Desenvolver uma proposta de serviço ou produto", "concluida": false},
+            {"id": "rendimentos-divulgar", "texto": "Divulgar o meu trabalho e procurar clientes", "concluida": false},
+            {"id": "rendimentos-concretizar", "texto": "Conseguir uma fonte adicional de rendimento", "concluida": false}
+          ]
         }
       ]
     },
@@ -98,19 +167,40 @@
           "id": "investir-formacao",
           "texto": "Investir na minha formação na área de TI",
           "como": "Escolhe uma área importante para o teu futuro e procura formação relevante.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "ti-escolher", "texto": "Identificar as competências de TI que quero desenvolver", "concluida": false},
+            {"id": "ti-pesquisar", "texto": "Pesquisar cursos e recursos de aprendizagem", "concluida": false},
+            {"id": "ti-inscrever", "texto": "Inscrever-me numa formação", "concluida": false},
+            {"id": "ti-estudar", "texto": "Concluir a formação escolhida", "concluida": false},
+            {"id": "ti-aplicar", "texto": "Aplicar os conhecimentos num projeto prático", "concluida": false}
+          ]
         },
         {
           "id": "aprender-lingua",
           "texto": "Continuar praticando espanhol diariamente",
           "como": "Estuda 15 a 20 minutos por dia e pratica a língua semanalmente.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "espanhol-nivel", "texto": "Identificar o meu nível atual de espanhol", "concluida": false},
+            {"id": "espanhol-recursos", "texto": "Organizar recursos de estudo", "concluida": false},
+            {"id": "espanhol-diario", "texto": "Praticar espanhol diariamente", "concluida": false},
+            {"id": "espanhol-audio", "texto": "Ouvir conteúdos em espanhol todas as semanas", "concluida": false},
+            {"id": "espanhol-conversa", "texto": "Praticar conversação regularmente", "concluida": false}
+          ]
         },
         {
           "id": "oportunidades-crescimento",
           "texto": "Procurar novas formas de fazer dinheiro artisticamente",
-          "como": "Pesquisa oportunidades regularmente e conversa com pessoas da tua área.",
-          "concluida": false
+          "como": "Pesquisa oportunidades de rendimento através da escrita, arte, colagem, produtos e atividades criativas.",
+          "concluida": false,
+          "etapas": [
+            {"id": "arte-identificar", "texto": "Identificar os meus trabalhos e competências artísticas", "concluida": false},
+            {"id": "arte-oportunidades", "texto": "Pesquisar formas de rentabilizar o meu trabalho", "concluida": false},
+            {"id": "arte-produto", "texto": "Escolher uma ideia de produto ou serviço artístico", "concluida": false},
+            {"id": "arte-portfolio", "texto": "Criar um pequeno portefólio", "concluida": false},
+            {"id": "arte-divulgar", "texto": "Apresentar e divulgar o meu trabalho", "concluida": false}
+          ]
         }
       ]
     },
@@ -122,26 +212,50 @@
         {
           "id": "tempo-familia",
           "texto": "Ligar mais vezes para a família e amigos",
-          "como": "Marca momentos regulares sem distrações, como refeições, passeios ou conversas.",
-          "concluida": false
+          "como": "Marca momentos regulares para conversar e manter contacto com as pessoas importantes.",
+          "concluida": false,
+          "etapas": [
+            {"id": "familia-lista", "texto": "Identificar as pessoas com quem quero manter mais contacto", "concluida": false},
+            {"id": "familia-frequencia", "texto": "Definir uma frequência de chamadas", "concluida": false},
+            {"id": "familia-contactar", "texto": "Reservar momentos para telefonar", "concluida": false},
+            {"id": "familia-manter", "texto": "Manter contacto regularmente", "concluida": false}
+          ]
         },
         {
           "id": "conhecer-pessoas",
           "texto": "Conhecer pessoas novas",
           "como": "Participa em atividades, cursos ou eventos relacionados com os teus interesses.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "pessoas-interesses", "texto": "Identificar atividades onde gostaria de conhecer pessoas", "concluida": false},
+            {"id": "pessoas-eventos", "texto": "Pesquisar eventos, cursos e encontros", "concluida": false},
+            {"id": "pessoas-participar", "texto": "Participar em atividades presenciais", "concluida": false},
+            {"id": "pessoas-contacto", "texto": "Manter contacto com pessoas que conhecer", "concluida": false}
+          ]
         },
         {
           "id": "limites-saudaveis",
           "texto": "Estabelecer limites saudáveis",
           "como": "Identifica o que é importante para ti e comunica os teus limites com clareza.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "limites-identificar", "texto": "Identificar situações em que preciso de estabelecer limites", "concluida": false},
+            {"id": "limites-prioridades", "texto": "Definir as minhas prioridades e necessidades", "concluida": false},
+            {"id": "limites-comunicar", "texto": "Comunicar os meus limites com clareza", "concluida": false},
+            {"id": "limites-manter", "texto": "Respeitar os limites que estabeleci", "concluida": false}
+          ]
         },
         {
           "id": "carinho-gratidao",
           "texto": "Demonstrar mais carinho e gratidão",
           "como": "Expressa apreço através de palavras, mensagens e pequenos gestos.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "carinho-mensagens", "texto": "Enviar mensagens a pessoas importantes", "concluida": false},
+            {"id": "carinho-gestos", "texto": "Ter pequenos gestos de carinho", "concluida": false},
+            {"id": "carinho-presenca", "texto": "Dedicar tempo de qualidade às pessoas próximas", "concluida": false},
+            {"id": "carinho-expressar", "texto": "Expressar gratidão com mais frequência", "concluida": false}
+          ]
         }
       ]
     },
@@ -150,71 +264,144 @@
       "nome": "Lazer e experiências",
       "icone": "✦",
       "metas": [
-	    {
+        {
           "id": "curso-desenho",
-          "texto": "Curso de desenho",
-          "como": "Me inscrever em um curso de desenho por dois meses.",
-          "concluida": false
+          "texto": "Fazer um curso de desenho",
+          "como": "Inscreve-te num curso de desenho com a duração de dois meses.",
+          "concluida": false,
+          "etapas": [
+            {"id": "desenho-pesquisar", "texto": "Pesquisar cursos de desenho", "concluida": false},
+            {"id": "desenho-escolher", "texto": "Escolher o curso e verificar horários", "concluida": false},
+            {"id": "desenho-inscrever", "texto": "Inscrever-me no curso", "concluida": false},
+            {"id": "desenho-material", "texto": "Preparar os materiais necessários", "concluida": false},
+            {"id": "desenho-concluir", "texto": "Frequentar e concluir os dois meses de curso", "concluida": false}
+          ]
         },
-		{
+        {
           "id": "fonte-desenho",
           "texto": "Fazer uma fonte",
-          "como": "Escrever uma fonte à mão para usar no blog e em outros lugares.",
-          "concluida": false
+          "como": "Desenvolve uma fonte manuscrita própria para utilizar no blog e noutros projetos.",
+          "concluida": false,
+          "etapas": [
+            {"id": "fonte-referencias", "texto": "Pesquisar referências tipográficas", "concluida": false},
+            {"id": "fonte-desenhar", "texto": "Desenhar letras à mão", "concluida": false},
+            {"id": "fonte-alfabeto", "texto": "Completar o alfabeto e os caracteres necessários", "concluida": false},
+            {"id": "fonte-digitalizar", "texto": "Digitalizar os desenhos", "concluida": false},
+            {"id": "fonte-finalizar", "texto": "Criar e testar a fonte digital", "concluida": false}
+          ]
         },
-		{
+        {
           "id": "bujo",
           "texto": "Ter um bujo mensal",
-          "como": "Fazer acompanhamento todas as semanas.",
-          "concluida": false
+          "como": "Cria um bullet journal mensal e faz o acompanhamento todas as semanas.",
+          "concluida": false,
+          "etapas": [
+            {"id": "bujo-material", "texto": "Escolher o caderno e os materiais", "concluida": false},
+            {"id": "bujo-estrutura", "texto": "Criar uma estrutura mensal simples", "concluida": false},
+            {"id": "bujo-preparar", "texto": "Preparar as páginas no início de cada mês", "concluida": false},
+            {"id": "bujo-rever", "texto": "Fazer uma revisão semanal", "concluida": false}
+          ]
         },
         {
           "id": "viagem-especial",
           "texto": "Fazer uma viagem sozinho",
           "como": "Define o destino, estima o orçamento e cria um plano de poupança.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "viagem-destino", "texto": "Escolher um destino", "concluida": false},
+            {"id": "viagem-orcamento", "texto": "Estimar os custos da viagem", "concluida": false},
+            {"id": "viagem-poupanca", "texto": "Criar uma poupança específica para a viagem", "concluida": false},
+            {"id": "viagem-reservas", "texto": "Reservar transporte e alojamento", "concluida": false},
+            {"id": "viagem-roteiro", "texto": "Preparar um roteiro flexível", "concluida": false},
+            {"id": "viagem-realizar", "texto": "Fazer a viagem", "concluida": false}
+          ]
         },
         {
           "id": "atividades-diferentes",
           "texto": "Experimentar atividades diferentes",
           "como": "Faz uma lista de experiências que nunca viveste e experimenta uma por trimestre.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "atividades-lista", "texto": "Criar uma lista de atividades que gostaria de experimentar", "concluida": false},
+            {"id": "atividades-escolher", "texto": "Escolher uma atividade por trimestre", "concluida": false},
+            {"id": "atividades-marcar", "texto": "Agendar as experiências", "concluida": false},
+            {"id": "atividades-realizar", "texto": "Experimentar pelo menos quatro atividades novas", "concluida": false}
+          ]
         },
         {
           "id": "tempo-hobbies",
           "texto": "Dedicar mais tempo aos meus hobbies",
           "como": "Reserva um horário semanal para atividades de que gostas.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "hobbies-lista", "texto": "Identificar os hobbies que quero praticar", "concluida": false},
+            {"id": "hobbies-horario", "texto": "Reservar tempo semanal para os hobbies", "concluida": false},
+            {"id": "hobbies-praticar", "texto": "Experimentar dedicar tempo a diferentes interesses", "concluida": false},
+            {"id": "hobbies-manter", "texto": "Manter uma rotina de atividades por prazer", "concluida": false}
+          ]
         },
         {
-          "id": "concertos-espetaculos",
-          "texto": "Ir no primavera sound",
-          "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
-          "concluida": false
+          "id": "primavera-sound",
+          "texto": "Ir ao Primavera Sound",
+          "como": "Acompanha a programação, prepara o orçamento e organiza a participação no festival.",
+          "concluida": false,
+          "etapas": [
+            {"id": "primavera-acompanhar", "texto": "Acompanhar anúncios e datas do festival", "concluida": false},
+            {"id": "primavera-orcamento", "texto": "Definir o orçamento disponível", "concluida": false},
+            {"id": "primavera-bilhete", "texto": "Comprar o bilhete", "concluida": false},
+            {"id": "primavera-organizar", "texto": "Organizar transporte e horários", "concluida": false},
+            {"id": "primavera-participar", "texto": "Ir ao festival", "concluida": false}
+          ]
         },
-		{
-          "id": "concertos-espetaculos",
-          "texto": "Ir em 12 concertos ou museus",
+        {
+          "id": "doze-eventos-culturais",
+          "texto": "Ir a 12 concertos ou museus",
           "como": "Acompanha a programação cultural e reserva antecipadamente os eventos escolhidos.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "eventos-pesquisar", "texto": "Pesquisar concertos, exposições e museus", "concluida": false},
+            {"id": "eventos-lista", "texto": "Criar uma lista de 12 experiências culturais", "concluida": false},
+            {"id": "eventos-calendario", "texto": "Distribuir as visitas ao longo do ano", "concluida": false},
+            {"id": "eventos-participar", "texto": "Realizar as primeiras seis visitas", "concluida": false},
+            {"id": "eventos-finalizar", "texto": "Completar as 12 experiências culturais", "concluida": false}
+          ]
         },
-		{
+        {
           "id": "concretizar-sonho",
           "texto": "Concretizar um sonho antigo",
           "como": "Escolhe um sonho, define o primeiro passo e reserva tempo para o concretizar.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "sonho-escolher", "texto": "Escolher o sonho que quero concretizar", "concluida": false},
+            {"id": "sonho-pesquisar", "texto": "Pesquisar o que é necessário para o realizar", "concluida": false},
+            {"id": "sonho-planeamento", "texto": "Criar um plano de execução", "concluida": false},
+            {"id": "sonho-primeiro-passo", "texto": "Dar o primeiro passo concreto", "concluida": false},
+            {"id": "sonho-realizar", "texto": "Concretizar o sonho", "concluida": false}
+          ]
         },
         {
           "id": "comprar-desejo",
           "texto": "Comprar algo que desejo há muito tempo",
           "como": "Define o que queres comprar, pesquisa preços e cria uma poupança específica.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "desejo-escolher", "texto": "Decidir exatamente o que quero comprar", "concluida": false},
+            {"id": "desejo-pesquisar", "texto": "Pesquisar preços e alternativas", "concluida": false},
+            {"id": "desejo-poupar", "texto": "Criar uma poupança específica", "concluida": false},
+            {"id": "desejo-comprar", "texto": "Comprar o artigo escolhido", "concluida": false}
+          ]
         },
         {
           "id": "sair-zona-conforto",
           "texto": "Sair mais da minha zona de conforto",
           "como": "Escolhe desafios pequenos e realiza uma experiência nova todos os meses.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "conforto-identificar", "texto": "Identificar experiências que costumo evitar", "concluida": false},
+            {"id": "conforto-lista", "texto": "Criar uma lista de pequenos desafios", "concluida": false},
+            {"id": "conforto-mensal", "texto": "Experimentar um desafio por mês", "concluida": false},
+            {"id": "conforto-registar", "texto": "Registar as experiências e aprendizagens", "concluida": false}
+          ]
         }
       ]
     },
@@ -227,95 +414,193 @@
           "id": "planear-semana",
           "texto": "Planear a semana todos os domingos",
           "como": "Reserva 20 minutos ao domingo para rever compromissos e definir prioridades.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "semana-escolher", "texto": "Escolher um horário fixo ao domingo", "concluida": false},
+            {"id": "semana-compromissos", "texto": "Rever compromissos e tarefas pendentes", "concluida": false},
+            {"id": "semana-prioridades", "texto": "Definir três prioridades semanais", "concluida": false},
+            {"id": "semana-preparar", "texto": "Preparar a agenda da semana seguinte", "concluida": false}
+          ]
         },
         {
           "id": "organizar-espacos",
           "texto": "Manter a casa e o espaço de trabalho organizados",
           "como": "Faz pequenas arrumações diárias e uma organização mais completa semanalmente.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "espacos-identificar", "texto": "Identificar os espaços que precisam de organização", "concluida": false},
+            {"id": "espacos-destralhar", "texto": "Separar objetos para manter, doar ou descartar", "concluida": false},
+            {"id": "espacos-organizar", "texto": "Organizar a casa e o espaço de trabalho", "concluida": false},
+            {"id": "espacos-manter", "texto": "Criar uma rotina de manutenção semanal", "concluida": false}
+          ]
         },
         {
           "id": "evitar-procrastinacao",
           "texto": "Evitar deixar tarefas para a última hora",
           "como": "Divide tarefas grandes em passos pequenos e começa pela primeira ação.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "procrastinacao-identificar", "texto": "Identificar tarefas que costumo adiar", "concluida": false},
+            {"id": "procrastinacao-dividir", "texto": "Dividir tarefas grandes em pequenas ações", "concluida": false},
+            {"id": "procrastinacao-prazo", "texto": "Definir prazos intermédios", "concluida": false},
+            {"id": "procrastinacao-comecar", "texto": "Começar as tarefas pela primeira ação possível", "concluida": false}
+          ]
         },
         {
           "id": "rotina-matinal",
           "texto": "Criar uma rotina matinal",
-          "como": "Escolhe três hábitos simples para repetir todas as manhãs.",
-          "concluida": false
+          "como": "Escolhe hábitos simples para repetir todas as manhãs.",
+          "concluida": false,
+          "etapas": [
+            {"id": "manha-escolher", "texto": "Escolher três hábitos para a manhã", "concluida": false},
+            {"id": "manha-horario", "texto": "Definir um horário para acordar", "concluida": false},
+            {"id": "manha-preparar", "texto": "Preparar o necessário na noite anterior", "concluida": false},
+            {"id": "manha-manter", "texto": "Praticar a rotina regularmente", "concluida": false}
+          ]
         },
         {
           "id": "objetivos-mensais",
           "texto": "Ter objetivos mensais definidos",
           "como": "No início de cada mês, escolhe prioridades realistas e mensuráveis.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "mensais-rever", "texto": "Rever os objetivos anuais no início do mês", "concluida": false},
+            {"id": "mensais-escolher", "texto": "Escolher três a cinco prioridades mensais", "concluida": false},
+            {"id": "mensais-dividir", "texto": "Dividir cada prioridade em tarefas semanais", "concluida": false},
+            {"id": "mensais-acompanhar", "texto": "Acompanhar o progresso ao longo do mês", "concluida": false}
+          ]
         },
         {
           "id": "revisao-mensal",
           "texto": "Fazer uma revisão das minhas metas no final de cada mês",
           "como": "Reserva um momento mensal para avaliar o que avançou e ajustar o que for necessário.",
-          "concluida": false
+          "concluida": false,
+          "etapas": [
+            {"id": "revisao-calendario", "texto": "Reservar um momento no final de cada mês", "concluida": false},
+            {"id": "revisao-conquistas", "texto": "Registar as metas e tarefas concluídas", "concluida": false},
+            {"id": "revisao-dificuldades", "texto": "Identificar dificuldades e tarefas adiadas", "concluida": false},
+            {"id": "revisao-ajustar", "texto": "Ajustar prioridades para o mês seguinte", "concluida": false}
+          ]
         }
       ]
     },
-	{
-	  "id": "projetos-criativos-autorais",
-	  "nome": "Projetos criativos e autorais",
-	  "icone": "✧",
-	  "metas": [
-		{
-		  "id": "criar-canal-youtube",
-		  "texto": "Criar um canal no YouTube",
-		  "como": "Define o conceito do canal, escolhe uma identidade visual, prepara uma apresentação e cria os primeiros conteúdos.",
-		  "concluida": false
-		},
-		{
-		  "id": "publicar-videos",
-		  "texto": "Publicar os primeiros vídeos no YouTube",
-		  "como": "Começa com vídeos simples sobre temas que gostas. Experimenta diferentes formatos e procura uma frequência de publicação sustentável.",
-		  "concluida": false
-		},
-		{
-		  "id": "retomar-newsletter",
-		  "texto": "Retomar a escrita da newsletter",
-		  "como": "Recupera o hábito de escrever, define os temas da publicação e prepara uma primeira edição para marcar o regresso.",
-		  "concluida": false
-		},
-		{
-		  "id": "publicar-newsletter",
-		  "texto": "Publicar pelo menos 6 edições da newsletter",
-		  "como": "Estabelece uma periodicidade realista e reserva momentos específicos para escrever, editar e enviar cada edição.",
-		  "concluida": false
-		},
-		{
-		  "id": "desenvolver-livro-autoral",
-		  "texto": "Desenvolver um livro de poemas, textos e colagens",
-		  "como": "Reúne os teus trabalhos, experimenta combinações entre texto e imagem e começa a construir uma identidade visual e narrativa para o livro.",
-		  "concluida": false
-		},
-		{
-		  "id": "publicar-livro-autoral",
-		  "texto": "Publicar o meu livro",
-		  "como": "Finaliza os conteúdos, prepara a paginação, pesquisa possibilidades de edição e impressão e define uma estratégia de publicação.",
-		  "concluida": false
-		},
-		{
-		  "id": "criar-workshops-artisticos",
-		  "texto": "Desenvolver propostas de workshops artísticos",
-		  "como": "Explora temas como escrita criativa, poesia, colagem e expressão visual. Define objetivos, materiais, duração e estrutura de cada experiência.",
-		  "concluida": false
-		},
-		{
-		  "id": "realizar-workshops",
-		  "texto": "Realizar os primeiros workshops artísticos",
-		  "como": "Organiza uma primeira sessão experimental, escolhe um espaço, prepara os materiais e recolhe opiniões dos participantes.",
-		  "concluida": false
-		}
-	  ]
-	}
-
+    {
+      "id": "projetos-criativos-autorais",
+      "nome": "Projetos criativos e autorais",
+      "icone": "✧",
+      "metas": [
+        {
+          "id": "criar-canal-youtube",
+          "texto": "Criar um canal no YouTube",
+          "como": "Define a identidade do canal e prepara a sua apresentação.",
+          "concluida": false,
+          "etapas": [
+            {"id": "youtube-identidade", "texto": "Definir o nome e a identidade do canal", "concluida": false},
+            {"id": "youtube-apresentacao", "texto": "Criar imagem de perfil, capa e descrição", "concluida": false},
+            {"id": "youtube-estrutura", "texto": "Organizar as secções e informações do canal", "concluida": false},
+            {"id": "youtube-criar", "texto": "Criar e configurar o canal", "concluida": false},
+            {"id": "youtube-ideias", "texto": "Preparar uma lista de ideias para vídeos", "concluida": false}
+          ]
+        },
+        {
+          "id": "publicar-videos",
+          "texto": "Publicar os primeiros vídeos no YouTube",
+          "como": "Começa com vídeos simples sobre temas que gostas. Experimenta diferentes formatos e procura uma frequência sustentável.",
+          "concluida": false,
+          "etapas": [
+            {"id": "videos-escolher", "texto": "Escolher os temas dos primeiros vídeos", "concluida": false},
+            {"id": "videos-guiões", "texto": "Escrever os primeiros guiões", "concluida": false},
+            {"id": "videos-gravar", "texto": "Gravar o primeiro vídeo", "concluida": false},
+            {"id": "videos-editar", "texto": "Editar o vídeo e preparar a miniatura", "concluida": false},
+            {"id": "videos-publicar", "texto": "Publicar o primeiro vídeo", "concluida": false},
+            {"id": "videos-continuar", "texto": "Publicar pelo menos mais três vídeos", "concluida": false}
+          ]
+        },
+        {
+          "id": "retomar-newsletter",
+          "texto": "Retomar a escrita da newsletter",
+          "como": "Recupera o hábito de escrever e prepara uma edição de regresso.",
+          "concluida": false,
+          "etapas": [
+            {"id": "newsletter-conceito", "texto": "Definir o conceito e os temas da newsletter", "concluida": false},
+            {"id": "newsletter-formato", "texto": "Definir uma estrutura para as edições", "concluida": false},
+            {"id": "newsletter-reunir", "texto": "Reunir ideias e textos para a primeira edição", "concluida": false},
+            {"id": "newsletter-escrever", "texto": "Escrever e editar a edição de regresso", "concluida": false},
+            {"id": "newsletter-regresso", "texto": "Enviar a primeira edição", "concluida": false}
+          ]
+        },
+        {
+          "id": "publicar-newsletter",
+          "texto": "Publicar pelo menos 6 edições da newsletter",
+          "como": "Estabelece uma periodicidade realista e reserva momentos para escrever, editar e enviar cada edição.",
+          "concluida": false,
+          "etapas": [
+            {"id": "newsletter-edicao-2", "texto": "Publicar a segunda edição", "concluida": false},
+            {"id": "newsletter-edicao-3", "texto": "Publicar a terceira edição", "concluida": false},
+            {"id": "newsletter-edicao-4", "texto": "Publicar a quarta edição", "concluida": false},
+            {"id": "newsletter-edicao-5", "texto": "Publicar a quinta edição", "concluida": false},
+            {"id": "newsletter-edicao-6", "texto": "Publicar a sexta edição", "concluida": false}
+          ]
+        },
+        {
+          "id": "desenvolver-livro-autoral",
+          "texto": "Desenvolver um livro de poemas, textos e colagens",
+          "como": "Reúne os teus trabalhos, experimenta combinações entre texto e imagem e constrói uma identidade visual e narrativa.",
+          "concluida": false,
+          "etapas": [
+            {"id": "livro-reunir", "texto": "Reunir poemas, textos e colagens existentes", "concluida": false},
+            {"id": "livro-selecionar", "texto": "Selecionar os trabalhos que farão parte do livro", "concluida": false},
+            {"id": "livro-organizar", "texto": "Organizar os conteúdos por temas ou secções", "concluida": false},
+            {"id": "livro-escrever", "texto": "Escrever os textos que faltam", "concluida": false},
+            {"id": "livro-colagens", "texto": "Desenvolver novas colagens e composições visuais", "concluida": false},
+            {"id": "livro-primeira-versao", "texto": "Montar a primeira versão completa do livro", "concluida": false},
+            {"id": "livro-rever", "texto": "Rever os textos e a sequência dos conteúdos", "concluida": false}
+          ]
+        },
+        {
+          "id": "publicar-livro-autoral",
+          "texto": "Publicar o meu livro",
+          "como": "Finaliza os conteúdos, prepara a paginação e a capa e define uma estratégia de publicação.",
+          "concluida": false,
+          "etapas": [
+            {"id": "publicar-livro-formato", "texto": "Escolher o formato e as dimensões do livro", "concluida": false},
+            {"id": "publicar-livro-paginar", "texto": "Preparar a paginação e o design da capa", "concluida": false},
+            {"id": "publicar-livro-pesquisar", "texto": "Pesquisar opções de impressão e publicação", "concluida": false},
+            {"id": "publicar-livro-prova", "texto": "Preparar e rever uma prova do livro", "concluida": false},
+            {"id": "publicar-livro-finalizar", "texto": "Finalizar os ficheiros para publicação", "concluida": false},
+            {"id": "publicar-livro-lancar", "texto": "Publicar e divulgar o livro", "concluida": false}
+          ]
+        },
+        {
+          "id": "criar-workshops-artisticos",
+          "texto": "Desenvolver propostas de workshops artísticos",
+          "como": "Explora temas como escrita criativa, poesia, colagem e expressão visual. Define objetivos, materiais, duração e estrutura.",
+          "concluida": false,
+          "etapas": [
+            {"id": "workshops-temas", "texto": "Escolher os temas dos workshops", "concluida": false},
+            {"id": "workshops-publico", "texto": "Definir o público a quem se destinam", "concluida": false},
+            {"id": "workshops-exercicios", "texto": "Criar exercícios e atividades práticas", "concluida": false},
+            {"id": "workshops-materiais", "texto": "Preparar materiais e referências", "concluida": false},
+            {"id": "workshops-programa", "texto": "Definir duração, estrutura e objetivos", "concluida": false},
+            {"id": "workshops-apresentacao", "texto": "Criar uma apresentação das propostas", "concluida": false}
+          ]
+        },
+        {
+          "id": "realizar-workshops",
+          "texto": "Realizar os primeiros workshops artísticos",
+          "como": "Organiza sessões experimentais, prepara os materiais e recolhe opiniões dos participantes.",
+          "concluida": false,
+          "etapas": [
+            {"id": "realizar-workshops-local", "texto": "Encontrar um espaço ou plataforma para realizar o workshop", "concluida": false},
+            {"id": "realizar-workshops-data", "texto": "Definir data e horário", "concluida": false},
+            {"id": "realizar-workshops-divulgar", "texto": "Divulgar a atividade e receber inscrições", "concluida": false},
+            {"id": "realizar-workshops-preparar", "texto": "Preparar o espaço e os materiais", "concluida": false},
+            {"id": "realizar-workshops-primeiro", "texto": "Realizar o primeiro workshop", "concluida": false},
+            {"id": "realizar-workshops-feedback", "texto": "Recolher opiniões e avaliar a experiência", "concluida": false},
+            {"id": "realizar-workshops-segundo", "texto": "Realizar uma segunda sessão", "concluida": false}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -12,7 +12,7 @@
     "Desenvolvimento Pessoal",
     "Criatividade e Hobbies",
     "Casa",
-    "Site",
+    "Site e Blog",
     "Outros"
   ],
   "tags": [
@@ -31,7 +31,7 @@
       "id": 2,
       "titulo": "Criar botão de like",
       "descricao": "Criar o meu próprio sisteminha de likes",
-      "categoria": "Site",
+      "categoria": "Site e Blog",
       "concluido": false,
       "tags": ["101"]
     },
@@ -570,6 +570,176 @@
       "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
       "tags": ["101"]
+    },
+    {
+      "id": 67,
+      "titulo": "Ir no Brasil",
+      "descricao": "",
+      "categoria": "Viagens e Aventuras",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 68,
+      "titulo": "Planejar a entrada",
+      "descricao": "",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 69,
+      "titulo": "Ouvir a discografia completa da Florence + The Machines",
+      "descricao": "",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 70,
+      "titulo": "Sortear 3 atividades da página de /prompts",
+      "descricao": "",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "Criar página de sobre e home page",
+      "descricao": "",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 72,
+      "titulo": "Fazer encadernação dos três volumes do Senhor dos Anéis",
+      "descricao": "",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "Criar página de sobre e home page",
+      "descricao": "",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": ["101"]
     }
+	,
+	{
+      "id": 71,
+      "titulo": "Arrumar stationary station para facilitar a criação",
+      "descricao": "",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 71,
+      "titulo": "",
+      "descricao": "",
+      "categoria": "",
+      "concluido": false,
+      "tags": ["101"]
+    }
+	
   ]
 }

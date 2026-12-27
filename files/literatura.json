@@ -1,0 +1,121 @@
+{
+  "overline": "PROJETO LITERÁRIO",
+  "titulo": "Literatura",
+  "subtitulo": "Livros que merecem ser lidos antes de morrer",
+  "periodos": {
+    "Antiguidade": {
+      "data": "≈ 0 — 476",
+      "tema": "mitos e heróis",
+      "livros": [
+        { "autor": "Aristóteles", "titulo": "Poética", "lido": false },
+        { "autor": "Homero", "titulo": "Odisseia", "lido": false },
+        { "autor": "Homero", "titulo": "Ilíada", "lido": false },
+        { "autor": "Platão", "titulo": "O Mito da Caverna", "lido": false }
+      ]
+    },
+    "Medieval": {
+      "data": "≈ 476 — 1492",
+      "tema": "religião",
+      "livros": [
+        { "autor": "Dante Alighieri", "titulo": "A Divina Comédia", "lido": false },
+        { "autor": "Matteo Bandello", "titulo": "A Trágica História de Romeu e Julieta", "lido": false }
+      ]
+    },
+    "Renascimento": {
+      "data": "≈ 1400 — 1600",
+      "tema": "ser humano",
+      "livros": [
+        { "autor": "William Shakespeare", "titulo": "Hamlet", "lido": false },
+        { "autor": "Erasmo de Roterdã", "titulo": "Elogio da Loucura", "lido": false },
+        { "autor": "Thomas More", "titulo": "Utopia", "lido": false },
+        { "autor": "Luís de Camões", "titulo": "Os Lusíadas", "lido": false }
+      ]
+    },
+    "Barroco": {
+      "data": "≈ 1600 — 1750",
+      "tema": "conflito",
+      "livros": [
+        { "autor": "John Milton", "titulo": "Paraíso Perdido", "lido": false },
+        { "autor": "Pedro Calderón de la Barca", "titulo": "La vida es sueño", "lido": false },
+        { "autor": "Padre António Vieira", "titulo": "Sermões", "lido": false },
+        { "autor": "Luís de Góngora", "titulo": "Soledades", "lido": false },
+        { "autor": "Miguel de Cervantes", "titulo": "Dom Quixote", "lido": false }
+      ]
+    },
+    "Arcadismo": {
+      "data": "≈ 1750 — 1820",
+      "tema": "simplicidade",
+      "livros": [
+        { "autor": "Tomás Antônio Gonzaga", "titulo": "Marília de Dirceu", "lido": false },
+        { "autor": "Tomás Antônio Gonzaga", "titulo": "Cartas Chilenas", "lido": false },
+        { "autor": "Cláudio Manuel da Costa", "titulo": "Obras Poéticas", "lido": false },
+        { "autor": "Basílio da Gama", "titulo": "O Uraguai", "lido": false },
+        { "autor": "Santa Rita Durão", "titulo": "Caramuru", "lido": false }
+      ]
+    },
+    "Romantismo": {
+      "data": "≈ 1820 — 1880",
+      "tema": "emoção",
+      "livros": [
+        { "autor": "Alexandre Dumas", "titulo": "O Conde de Monte Cristo", "lido": false },
+        { "autor": "Emily Brontë", "titulo": "O Morro dos Ventos Uivantes", "lido": true },
+        { "autor": "Charlotte Brontë", "titulo": "Jane Eyre", "lido": false },
+        { "autor": "José de Alencar", "titulo": "Iracema", "lido": false },
+        { "autor": "Oscar Wilde", "titulo": "O Retrato de Dorian Gray", "lido": true },
+        { "autor": "Victor Hugo", "titulo": "Os Miseráveis", "lido": false }
+      ]
+    },
+    "Realismo": {
+      "data": "≈ 1880 — 1910",
+      "tema": "crítica social",
+      "livros": [
+        { "autor": "Aluísio Azevedo", "titulo": "O Cortiço", "lido": false },
+        { "autor": "Érico Veríssimo", "titulo": "O Tempo e o Vento", "lido": false },
+        { "autor": "Fiódor Dostoiévski", "titulo": "Crime e Castigo", "lido": false },
+        { "autor": "Fiódor Dostoiévski", "titulo": "Memórias do Subsolo", "lido": true },
+        { "autor": "Gustave Flaubert", "titulo": "Madame Bovary", "lido": false },
+        { "autor": "Machado de Assis", "titulo": "Dom Casmurro", "lido": false },
+        { "autor": "Machado de Assis", "titulo": "Memórias Póstumas de Brás Cubas", "lido": false }
+      ]
+    },
+    "Modernismo": {
+      "data": "≈ 1910 — 1970",
+      "tema": "inovação",
+      "livros": [
+        { "autor": "James Joyce", "titulo": "Ulisses", "lido": false },
+        { "autor": "Franz Kafka", "titulo": "A Metamorfose", "lido": false },
+        { "autor": "Virginia Woolf", "titulo": "Mrs Dalloway", "lido": false },
+        { "autor": "João Guimarães Rosa", "titulo": "Grande Sertão: Veredas", "lido": false },
+        { "autor": "Mário de Andrade", "titulo": "Macunaíma", "lido": false }
+      ]
+    },
+    "Contemporâneo": {
+      "data": "≈ 1970 — hoje",
+      "tema": "diversidade",
+      "livros": [
+        { "autor": "Chimamanda Ngozi Adichie", "titulo": "Americanah", "lido": true },
+        { "autor": "J. M. Coetzee", "titulo": "Desgraça", "lido": false },
+        { "autor": "Elena Ferrante", "titulo": "A Amiga Genial", "lido": false },
+        { "autor": "Kazuo Ishiguro", "titulo": "Não Me Abandone Jamais", "lido": true },
+        { "autor": "Milan Kundera", "titulo": "A Festa da Insignificância", "lido": true },
+        { "autor": "Haruki Murakami", "titulo": "Kafka à Beira-Mar", "lido": false },
+        { "autor": "Orhan Pamuk", "titulo": "O Museu da Inocência", "lido": false },
+        { "autor": "Don DeLillo", "titulo": "Submundo", "lido": false },
+        { "autor": "Zadie Smith", "titulo": "Dentes Brancos", "lido": false },
+        { "autor": "José Saramago", "titulo": "Ensaio sobre a Cegueira", "lido": true },
+        { "autor": "Gabriel García Márquez", "titulo": "Cem Anos de Solidão", "lido": false },
+        { "autor": "Roberto Bolaño", "titulo": "2666", "lido": false },
+        { "autor": "Tayeb Salih", "titulo": "Temporada de Migração para o Norte", "lido": false },
+        { "autor": "Yōko Ogawa", "titulo": "A Polícia da Memória", "lido": false },
+        { "autor": "Jostein Gaarder", "titulo": "O Mundo de Sofia", "lido": false },
+        { "autor": "Ana Maria Gonçalves", "titulo": "Um Defeito de Cor", "lido": false },
+        { "autor": "Conceição Evaristo", "titulo": "Becos da Memória", "lido": false },
+        { "autor": "Conceição Evaristo", "titulo": "Ponciá Vicêncio", "lido": false },
+        { "autor": "L. Frank Baum", "titulo": "O Mágico de Oz", "lido": false },
+        { "autor": "Pedro Bandeira", "titulo": "A Marca de uma Lágrima", "lido": true },
+        { "autor": "James Baldwin", "titulo": "O Quarto de Giovanni", "lido": true },
+        { "autor": "Donna Tartt", "titulo": "O Pintassilgo", "lido": false }
+      ]
+    }
+  }
+}

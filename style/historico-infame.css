@@ -467,7 +467,6 @@ img.capa-livro{
 }
 
 .album-disc-title {
-  font-family: "Courier New", monospace;
   font-size: 7px;
   line-height: 1.2;
   font-weight: bold;
@@ -504,7 +503,6 @@ img.capa-livro{
   display: block;
   margin-top: 12px;
   text-align: center;
-  font-family: "Courier New", monospace;
   font-size: 9px;
   letter-spacing: .08em;
   color: var(--cor-texto-suave);
@@ -559,7 +557,6 @@ img.capa-livro{
   padding: 0 0 0 22px;
   column-count: 2;
   column-gap: 60px;
-  font-family: "Courier New", monospace;
   font-size: 11px;
 }
 

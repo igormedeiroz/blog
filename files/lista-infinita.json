@@ -1056,7 +1056,7 @@
       "descricao": "Escrever à mão para guardar a memória.",
       "categoria": "Relacionamentos",
       "concluido": false,
-      "tags": []
+      "tags": ["101"]
     },
     {
       "id": 131,
@@ -1067,42 +1067,18 @@
       "tags": []
     },
     {
-      "id": 132,
-      "titulo": "Acordar antes do sol nascer para tomar café em silêncio",
-      "descricao": "Aproveitar a manhã tranquila sem pressa.",
-      "categoria": "Experiências",
-      "concluido": false,
-      "tags": []
-    },
-    {
-      "id": 133,
-      "titulo": "Passar uma semana sem reclamar em voz alta",
-      "descricao": "Observar quando der vontade de reclamar e deixar passar.",
-      "categoria": "Desenvolvimento Pessoal",
-      "concluido": false,
-      "tags": []
-    },
-    {
       "id": 134,
       "titulo": "Fazer uma caminhada longa sem fones de ouvido",
       "descricao": "Prestar atenção apenas nos sons da rua ou da natureza.",
       "categoria": "Saúde e Fitness",
       "concluido": false,
-      "tags": []
+      "tags": ["101"]
     },
     {
       "id": 135,
       "titulo": "Rotina de noite sem telas por 14 dias",
       "descricao": "Desligar ecrãs 1 hora antes de dormir durante 14 dias seguidos.",
       "categoria": "Saúde e Fitness",
-      "concluido": false,
-      "tags": []
-    },
-    {
-      "id": 136,
-      "titulo": "Guardar trocos durante 6 meses para uma experiência",
-      "descricao": "Ou arredondar um valor fixo por semana.",
-      "categoria": "Finanças",
       "concluido": false,
       "tags": []
     },
@@ -1151,14 +1127,6 @@
       "titulo": "Fazer colagem ou ilustração só com sobras",
       "descricao": "Usar recortes de embalagens, bilhetes, envelopes usados e jornais.",
       "categoria": "Criatividade e Hobbies",
-      "concluido": false,
-      "tags": []
-    },
-    {
-      "id": 143,
-      "titulo": "Aprender o básico de bordado livre",
-      "descricao": "Personalizar uma peça de roupa ou uma ecobag.",
-      "categoria": "Aprendizagem",
       "concluido": false,
       "tags": []
     },
@@ -1294,14 +1262,6 @@
       "id": 160,
       "titulo": "Beber 2L de água por dia durante 15 dias",
       "descricao": "Anotar se senti diferença no sono, na pele ou na disposição.",
-      "categoria": "Saúde e Fitness",
-      "concluido": false,
-      "tags": []
-    },
-    {
-      "id": 161,
-      "titulo": "Aprender 3 pequenos-almoços saudáveis diferentes",
-      "descricao": "Para não cair sempre na mesma rotina.",
       "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": []

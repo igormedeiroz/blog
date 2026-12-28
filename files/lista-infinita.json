@@ -1,4 +1,3 @@
-
 {
   "categorias_disponiveis": [
     "Viagens e Aventuras",
@@ -471,7 +470,7 @@
       "id": 57,
       "titulo": "Saltar de paraquedas",
       "descricao": "Experimentar um salto de paraquedas acompanhado por profissionais.",
-      "categoria": "Aventuras",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": []
     },
@@ -479,7 +478,7 @@
       "id": 58,
       "titulo": "Fazer uma caminhada noturna numa montanha com guia",
       "descricao": "Explorar uma montanha durante a noite, acompanhado por um guia, e observar a paisagem e o céu estrelado.",
-      "categoria": "Aventuras",
+      "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": []
     },
@@ -556,7 +555,7 @@
       "tags": []
     },
     {
-      "id": 67,
+      "id": 68,
       "titulo": "Treinar maquiagem 30 vezes",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
@@ -564,7 +563,7 @@
       "tags": ["101"]
     },
     {
-      "id": 68,
+      "id": 69,
       "titulo": "Fazer 6 meses de aulas de autodefesa",
       "descricao": "",
       "categoria": "Desenvolvimento Pessoal",
@@ -572,182 +571,764 @@
       "tags": ["101"]
     },
     {
-      "id": 67,
+      "id": 70,
       "titulo": "Ir no Brasil",
       "descricao": "",
       "categoria": "Viagens e Aventuras",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 68,
+    {
+      "id": 71,
       "titulo": "Planejar a entrada",
       "descricao": "",
       "categoria": "Casa",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 69,
+    {
+      "id": 72,
       "titulo": "Ouvir a discografia completa da Florence + The Machines",
       "descricao": "",
       "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 70,
+    {
+      "id": 73,
       "titulo": "Sortear 3 atividades da página de /prompts",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 71,
+    {
+      "id": 74,
       "titulo": "Criar página de sobre e home page",
       "descricao": "",
       "categoria": "Site e Blog",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 72,
+    {
+      "id": 75,
       "titulo": "Fazer encadernação dos três volumes do Senhor dos Anéis",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 73,
+    {
+      "id": 76,
       "titulo": "Criar uma zine digital",
       "descricao": "",
       "categoria": "Site e Blog",
       "concluido": false,
       "tags": ["101"]
-    }
-	,
-	{
-      "id": 74,
+    },
+    {
+      "id": 77,
       "titulo": "Arrumar stationary station para facilitar a criação",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 75,
+    {
+      "id": 78,
       "titulo": "Comprar cartas na feira da ladra",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 76,
+    {
+      "id": 79,
       "titulo": "Fazer uma zine",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 78,
+    {
+      "id": 80,
       "titulo": "Scannear todas as minhas roupas em um aplicativo",
       "descricao": "Para entender o meu estilo pessoal e começar a combinar mais roupas.",
       "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 79,
+    {
+      "id": 81,
       "titulo": "Fazer clareamento nos dentes",
       "descricao": "",
       "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 80,
+    {
+      "id": 82,
       "titulo": "Dar uma festa em casa",
       "descricao": "",
       "categoria": "Relacionamentos",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 81,
+    {
+      "id": 83,
       "titulo": "Ler a primeira trilogia de Mistborn",
       "descricao": "",
       "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 82,
+    {
+      "id": 84,
       "titulo": "Construir um layout atemporal",
       "descricao": "Para que eu consiga só ir adicionando novos temas e poucas alterações.",
       "categoria": "Site e Blog",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 83,
+    {
+      "id": 85,
       "titulo": "Fazer 48h de jejum",
       "descricao": "",
       "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 84,
+    {
+      "id": 86,
       "titulo": "Memorizar um poema",
       "descricao": "",
       "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 85,
+    {
+      "id": 87,
       "titulo": "Desvirtualizar uma amizade",
       "descricao": "Alô entreblogs?",
       "categoria": "Relacionamentos",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 86,
+    {
+      "id": 88,
       "titulo": "Ter um six pack",
       "descricao": "",
       "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 87,
+    {
+      "id": 89,
       "titulo": "Comprar uma stand desk",
       "descricao": "",
       "categoria": "Casa",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 89,
+    {
+      "id": 90,
       "titulo": "Learn how to live with less",
       "descricao": "The more shit you buy, the less satisfaction you'll get from things and the more they become a prison.",
       "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
       "tags": ["101"]
     },
-	{
-      "id": 90,
+    {
+      "id": 91,
       "titulo": "Fazer uma ilustração digital",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
+    },
+    {
+      "id": 92,
+      "titulo": "Fazer um mês de \"no-buy\"",
+      "descricao": "Comprar apenas o essencial durante um mês inteiro.",
+      "categoria": "Finanças",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 93,
+      "titulo": "Cancelar assinaturas digitais sem uso",
+      "descricao": "Cancelar todas as assinaturas digitais que não uso há mais de 2 meses.",
+      "categoria": "Finanças",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 94,
+      "titulo": "Aprender o básico de investimentos",
+      "descricao": "Aprender o básico de investimentos e fazer a primeira aplicação.",
+      "categoria": "Finanças",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 95,
+      "titulo": "Criar uma reserva de emergência",
+      "descricao": "Criar uma reserva de emergência equivalente a alguns meses de despesas.",
+      "categoria": "Finanças",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 96,
+      "titulo": "Aprender a fazer pão de fermentação natural",
+      "descricao": "Aprender a fazer pão de fermentação natural ou uma receita clássica do zero.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 97,
+      "titulo": "Aprender o básico de fotografia analógica",
+      "descricao": "Fazer um curso ou aprender o básico de fotografia analógica.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 98,
+      "titulo": "Aprender a costurar o básico",
+      "descricao": "Consertar uma peça ou fazer uma ecobag.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 99,
+      "titulo": "Estudar um idioma durante 30 dias seguidos",
+      "descricao": "Aprender um idioma novo ou melhorar um nível durante 30 dias consecutivos.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 100,
+      "titulo": "Criar um cantinho de leitura confortável",
+      "descricao": "Montar um espaço aconchegante de leitura com iluminação quente.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 101,
+      "titulo": "Fazer uma limpa geral no guarda-roupa",
+      "descricao": "Doar tudo o que não uso há mais de 1 ano.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 102,
+      "titulo": "Cultivar uma horta de ervas aromáticas",
+      "descricao": "Cultivar e manter ervas aromáticas ou propagar uma planta com sucesso.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 103,
+      "titulo": "Escrever um post por mês durante 6 meses seguidos",
+      "descricao": "Manter constância no blog ou completar um desafio de escrita.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 104,
+      "titulo": "Criar uma página de /uses",
+      "descricao": "Listar as ferramentas, apps e objetos que uso no dia a dia.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 105,
+      "titulo": "Fazer backup completo do blog e fotos",
+      "descricao": "Salvar o blog e o arquivo de fotos em dois lugares diferentes.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 106,
+      "titulo": "Arquivar e organizar rascunhos antigos do blog",
+      "descricao": "Publicar ou apagar de vez os rascunhos parados.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 107,
+      "titulo": "Passar um fim de semana inteiro totalmente offline",
+      "descricao": "Deixar o telemóvel em modo avião durante o fim de semana.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 108,
+      "titulo": "Ir ao cinema sozinho sem ler a sinopse",
+      "descricao": "Escolher um filme às cegas e ir ver sozinho.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 109,
+      "titulo": "Escrever uma carta para o meu eu do fim dos 1001 dias",
+      "descricao": "Abrir apenas em 28 de setembro de 2029.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 110,
+      "titulo": "Passar uma tarde num café lendo sem o telemóvel",
+      "descricao": "Levar um livro físico e deixar o telemóvel fora da mesa.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 111,
+      "titulo": "Fazer um piquenique no pôr do sol",
+      "descricao": "Preparar comidas em casa e ver o pôr do sol.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 112,
+      "titulo": "Organizar ficheiros do computador e Google Drive",
+      "descricao": "Arrumar pastas, documentos e apagar o que não é necessário.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 113,
+      "titulo": "Fazer um check-up médico e dentário completo",
+      "descricao": "Colocar os exames de rotina em dia.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 114,
+      "titulo": "Criar um caderno de receitas favoritas à mão",
+      "descricao": "Registar num caderno físico as receitas que mais gosto.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 115,
+      "titulo": "Fazer um diário de bordo ilustrado",
+      "descricao": "Registar uma viagem ou um fim de semana num caderno ilustrado.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 116,
+      "titulo": "Criar uma cápsula do tempo física",
+      "descricao": "Guardar objetos e notas para abrir daqui a 5 anos.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 117,
+      "titulo": "Aprender a fazer carimbos artesanais",
+      "descricao": "Fazer carimbos em linogravura ou borracha para assinar cartas e livros.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 118,
+      "titulo": "Montar uma playlist definitiva de 2027 a 2029",
+      "descricao": "Reunir as músicas que marcaram cada fase dos 1001 dias.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 119,
+      "titulo": "Revelar um rolo de filme fotográfico",
+      "descricao": "Fazer um ensaio analógico ou a preto e branco e emoldurar a melhor foto.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 120,
+      "titulo": "Criar um arquivo de links curados no blog",
+      "descricao": "Guardar links favoritos da internet que não quero perder.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 121,
+      "titulo": "Escrever uma retrospectiva em 2027, 2028 e 2029",
+      "descricao": "Publicar um balanço de fim de ano em cada ano do desafio.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 122,
+      "titulo": "Fazer uma página de /now ou /estacoes",
+      "descricao": "Atualizar a página a cada mudança de estação.",
+      "categoria": "Site e Blog",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 123,
+      "titulo": "Assistir a uma peça de teatro, ópera ou concerto clássico",
+      "descricao": "Ir a um espetáculo ao vivo diferente da minha rotina.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 124,
+      "titulo": "Passar uma tarde numa biblioteca pública diferente",
+      "descricao": "Ler sem rumo numa biblioteca que ainda não conheço.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 125,
+      "titulo": "Comprar um livro às cegas e ler até ao fim",
+      "descricao": "Escolher pela capa ou recomendação aleatória.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 126,
+      "titulo": "Ver um filme numa língua que nunca assisti",
+      "descricao": "Sem ser inglês, português ou espanhol.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 127,
+      "titulo": "Conhecer 3 cafés independentes novos",
+      "descricao": "Explorar cafés da minha região e escolher o favorito.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 128,
+      "titulo": "Enviar uma carta ou postal à mão pelo correio",
+      "descricao": "Enviar para um amigo que mora longe.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 129,
+      "titulo": "Cozinhar um jantar completo para alguém especial",
+      "descricao": "Preparar entrada, prato principal e sobremesa.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 130,
+      "titulo": "Pedir e registar a receita icónica de um familiar mais velho",
+      "descricao": "Escrever à mão para guardar a memória.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 131,
+      "titulo": "Fazer uma tarde de voluntariado",
+      "descricao": "Ajudar numa causa ou abrigo local.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 132,
+      "titulo": "Acordar antes do sol nascer para tomar café em silêncio",
+      "descricao": "Aproveitar a manhã tranquila sem pressa.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 133,
+      "titulo": "Passar uma semana sem reclamar em voz alta",
+      "descricao": "Observar quando der vontade de reclamar e deixar passar.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 134,
+      "titulo": "Fazer uma caminhada longa sem fones de ouvido",
+      "descricao": "Prestar atenção apenas nos sons da rua ou da natureza.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 135,
+      "titulo": "Rotina de noite sem telas por 14 dias",
+      "descricao": "Desligar ecrãs 1 hora antes de dormir durante 14 dias seguidos.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 136,
+      "titulo": "Guardar trocos durante 6 meses para uma experiência",
+      "descricao": "Ou arredondar um valor fixo por semana.",
+      "categoria": "Finanças",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 137,
+      "titulo": "Atualizar o portfólio ou currículo",
+      "descricao": "Manter atualizado mesmo sem estar à procura de emprego.",
+      "categoria": "Carreira",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 138,
+      "titulo": "Vender ou desapegar de 10 itens parados em casa",
+      "descricao": "Dar destino a coisas que estão a juntar poeira.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 139,
+      "titulo": "Fazer um álbum de amostras de cores e texturas",
+      "descricao": "Fotografar ou colar recortes de uma única paleta de cores durante um mês.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 140,
+      "titulo": "Escrever 500 palavras por dia durante 14 dias",
+      "descricao": "Sem editar nem julgar enquanto escreve.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 141,
+      "titulo": "Criar um pôster ou capa de livro imaginária",
+      "descricao": "Para uma história que ainda não existe.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 142,
+      "titulo": "Fazer colagem ou ilustração só com sobras",
+      "descricao": "Usar recortes de embalagens, bilhetes, envelopes usados e jornais.",
+      "categoria": "Criatividade e Hobbies",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 143,
+      "titulo": "Aprender o básico de bordado livre",
+      "descricao": "Personalizar uma peça de roupa ou uma ecobag.",
+      "categoria": "Aprendizagem",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 144,
+      "titulo": "Fazer um clube do livro de 2 pessoas",
+      "descricao": "Ler um livro ao mesmo tempo que um amigo e marcar um café para discutir.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 145,
+      "titulo": "Ouvir um álbum inteiro no escuro sem distrações",
+      "descricao": "Do início ao fim, sem mexer no telemóvel.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 146,
+      "titulo": "Visitar um museu num horário vazio",
+      "descricao": "Ficar pelo menos 10 minutos a olhar para uma única obra.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 147,
+      "titulo": "Assistir a um documentário sobre um tema desconhecido",
+      "descricao": "Sobre algo que eu não saiba absolutamente nada.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 148,
+      "titulo": "Fazer uma maratona de um único diretor",
+      "descricao": "Ver 3 ou 4 filmes do mesmo diretor num fim de semana.",
+      "categoria": "Cultura",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 149,
+      "titulo": "Passar uma tarde inteira sem relógio",
+      "descricao": "Comer quando der fome e ir embora quando cansar.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 150,
+      "titulo": "Apanhar transporte público sem destino fixo",
+      "descricao": "Descer num bairro onde nunca andei e caminhar por uma hora.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 151,
+      "titulo": "Provar a culinária de um país que nunca experimentei",
+      "descricao": "Fazer um dia de turista gastronómico.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 152,
+      "titulo": "Ver o pôr do sol em 5 lugares diferentes num verão",
+      "descricao": "Explorar novos cantos para ver o fim de tarde.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 153,
+      "titulo": "Ir a uma feira de antiguidades com orçamento baixo",
+      "descricao": "Levar 5 ou 10 € e trazer o objeto mais curioso que encontrar.",
+      "categoria": "Experiências",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 154,
+      "titulo": "Fazer uma limpeza digital pesada",
+      "descricao": "Cancelar newsletters que não leio, sair de grupos mudos e dar unfollow.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 155,
+      "titulo": "Imprimir 20 fotos favoritas dos últimos anos",
+      "descricao": "Colocar na parede, em porta-retratos ou num álbum.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 156,
+      "titulo": "Mudar a cara de um cómodo sem gastar dinheiro",
+      "descricao": "Trocar a roupa de cama, iluminação ou disposição dos móveis.",
+      "categoria": "Casa",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 157,
+      "titulo": "Organizar senhas num gerenciador",
+      "descricao": "Apagar contas antigas que não uso mais.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 158,
+      "titulo": "Experimentar uma modalidade de exercício nova",
+      "descricao": "Testar natação, pilates, boxe, ioga, patins ou dança de salão.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 159,
+      "titulo": "Caminhar 30 minutos ao ar livre por 14 dias",
+      "descricao": "Todos os dias durante duas semanas seguidas.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 160,
+      "titulo": "Beber 2L de água por dia durante 15 dias",
+      "descricao": "Anotar se senti diferença no sono, na pele ou na disposição.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 161,
+      "titulo": "Aprender 3 pequenos-almoços saudáveis diferentes",
+      "descricao": "Para não cair sempre na mesma rotina.",
+      "categoria": "Saúde e Fitness",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 162,
+      "titulo": "Gravar uma entrevista com um familiar mais velho",
+      "descricao": "Em áudio ou vídeo sobre a infância e juventude dele.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": ["101"]
+    },
+    {
+      "id": 163,
+      "titulo": "Deixar um bilhete escondido para alguém que amo",
+      "descricao": "Na bolsa ou no bolso como surpresa.",
+      "categoria": "Relacionamentos",
+      "concluido": false,
+      "tags": []
+    },
+    {
+      "id": 164,
+      "titulo": "Listar as 10 coisas que me fizeram mais feliz por ano",
+      "descricao": "Fazer em 2027, 2028 e 2029 para reler no fim dos 1001 dias.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": []
     }
-	
   ]
 }

@@ -835,22 +835,6 @@
       "tags": ["101"]
     },
     {
-      "id": 103,
-      "titulo": "Escrever um post por mês durante 6 meses seguidos",
-      "descricao": "Manter constância no blog ou completar um desafio de escrita.",
-      "categoria": "Site e Blog",
-      "concluido": false,
-      "tags": ["101"]
-    },
-    {
-      "id": 104,
-      "titulo": "Criar uma página de /uses",
-      "descricao": "Listar as ferramentas, apps e objetos que uso no dia a dia.",
-      "categoria": "Site e Blog",
-      "concluido": false,
-      "tags": ["101"]
-    },
-    {
       "id": 105,
       "titulo": "Fazer backup completo do blog e fotos",
       "descricao": "Salvar o blog e o arquivo de fotos em dois lugares diferentes.",

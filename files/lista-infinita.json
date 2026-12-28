@@ -620,7 +620,7 @@
       "tags": ["101"]
     },
 	{
-      "id": 71,
+      "id": 73,
       "titulo": "Criar uma zine digital",
       "descricao": "",
       "categoria": "Site e Blog",
@@ -629,7 +629,7 @@
     }
 	,
 	{
-      "id": 71,
+      "id": 74,
       "titulo": "Arrumar stationary station para facilitar a criação",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
@@ -637,7 +637,7 @@
       "tags": ["101"]
     },
 	{
-      "id": 71,
+      "id": 75,
       "titulo": "Comprar cartas na feira da ladra",
       "descricao": "",
       "categoria": "Criatividade e Hobbies",
@@ -645,98 +645,106 @@
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 76,
+      "titulo": "Fazer uma zine",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
-      "descricao": "",
-      "categoria": "",
+      "id": 78,
+      "titulo": "Scannear todas as minhas roupas em um aplicativo",
+      "descricao": "Para entender o meu estilo pessoal e começar a combinar mais roupas.",
+      "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 79,
+      "titulo": "Fazer clareamento nos dentes",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 80,
+      "titulo": "Dar uma festa em casa",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Relacionamentos",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 81,
+      "titulo": "Ler a primeira trilogia de Mistborn",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
-      "descricao": "",
-      "categoria": "",
+      "id": 82,
+      "titulo": "Construir um layout atemporal",
+      "descricao": "Para que eu consiga só ir adicionando novos temas e poucas alterações.",
+      "categoria": "Site e Blog",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 83,
+      "titulo": "Fazer 48h de jejum",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 84,
+      "titulo": "Memorizar um poema",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Cultura",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
-      "descricao": "",
-      "categoria": "",
+      "id": 85,
+      "titulo": "Desvirtualizar uma amizade",
+      "descricao": "Alô entreblogs?",
+      "categoria": "Relacionamentos",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 86,
+      "titulo": "Ter um six pack",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Saúde e Fitness",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 87,
+      "titulo": "Comprar uma stand desk",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Casa",
       "concluido": false,
       "tags": ["101"]
     },
 	{
-      "id": 71,
-      "titulo": "",
+      "id": 89,
+      "titulo": "Learn how to live with less",
+      "descricao": "The more shit you buy, the less satisfaction you'll get from things and the more they become a prison.",
+      "categoria": "Desenvolvimento Pessoal",
+      "concluido": false,
+      "tags": ["101"]
+    },
+	{
+      "id": 90,
+      "titulo": "Começar a fazer ilustrações digitais",
       "descricao": "",
-      "categoria": "",
+      "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
     }

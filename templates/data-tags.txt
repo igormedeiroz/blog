@@ -5,3 +5,5 @@
 <div class="local-marcador" data-type="local" data-pais="PRT" data-nome="Portugal"></div>
 
 #FOTOLOG
+
+data-type="fotolog" data-comment=""

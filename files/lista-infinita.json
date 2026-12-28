@@ -904,7 +904,7 @@
       "descricao": "Preparar comidas em casa e ver o pôr do sol.",
       "categoria": "Experiências",
       "concluido": false,
-      "tags": []
+      "tags": ["101"]
     },
     {
       "id": 112,
@@ -912,7 +912,7 @@
       "descricao": "Arrumar pastas, documentos e apagar o que não é necessário.",
       "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
-      "tags": []
+      "tags": ["101"]
     },
     {
       "id": 113,
@@ -948,19 +948,11 @@
     },
     {
       "id": 117,
-      "titulo": "Aprender a fazer carimbos artesanais",
+      "titulo": "Fazer carimbos artesanais",
       "descricao": "Fazer carimbos em linogravura ou borracha para assinar cartas e livros.",
       "categoria": "Criatividade e Hobbies",
       "concluido": false,
       "tags": ["101"]
-    },
-    {
-      "id": 118,
-      "titulo": "Montar uma playlist definitiva de 2027 a 2029",
-      "descricao": "Reunir as músicas que marcaram cada fase dos 1001 dias.",
-      "categoria": "Cultura",
-      "concluido": false,
-      "tags": []
     },
     {
       "id": 119,
@@ -971,25 +963,9 @@
       "tags": []
     },
     {
-      "id": 120,
-      "titulo": "Criar um arquivo de links curados no blog",
-      "descricao": "Guardar links favoritos da internet que não quero perder.",
-      "categoria": "Site e Blog",
-      "concluido": false,
-      "tags": []
-    },
-    {
       "id": 121,
       "titulo": "Escrever uma retrospectiva em 2027, 2028 e 2029",
       "descricao": "Publicar um balanço de fim de ano em cada ano do desafio.",
-      "categoria": "Site e Blog",
-      "concluido": false,
-      "tags": []
-    },
-    {
-      "id": 122,
-      "titulo": "Fazer uma página de /now ou /estacoes",
-      "descricao": "Atualizar a página a cada mudança de estação.",
       "categoria": "Site e Blog",
       "concluido": false,
       "tags": []
@@ -1012,7 +988,7 @@
     },
     {
       "id": 125,
-      "titulo": "Comprar um livro às cegas e ler até ao fim",
+      "titulo": "Ler algum livro da minha estante escolhido por um amigo",
       "descricao": "Escolher pela capa ou recomendação aleatória.",
       "categoria": "Cultura",
       "concluido": false,

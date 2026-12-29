@@ -1,15 +1,16 @@
+
 <div class="album-review">
 
   <div class="album-player" role="button" tabindex="0" aria-expanded="false" title="Clique para ver a tracklist">
     <div class="album-disc">
-      <div class="album-disc-bg" style="background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhueUOXeiaLB3acxUuQvbbAo8jB8MSmqSNGaiH9yHpc0JKil9KJlyAoHkO9e_s6jTelfgt9ERDtatR9Y952hLQ4fR4Cc0SQbbpQ2jze_jRB8ywiq5owPewtuogrEmNOabS_Q9PjNX3t9ZUK4XQUrYAsf1-TedGIQedVBEsGdbuYlZkk0Wp5Z6RY3NkXR6w/s500/truue.png')"></div>
+      <div class="album-disc-bg" style="background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR94Cf1PAw2iPGu0N4aLERuvZZZg57u3pdeuflqJndhMgvFLo-SdBmvPtKtEeaYvdR9hSzDzUhGZdaxm9av2Cl7yUh5f0YSYxgiJYGRCjPMNp11bwdMGU1NQHZ0bCIhUbw55jtyOMgH8SAdZ-s19Z4ONDrVBOPkiwTsAUfK2YPfRLvufuIrItpJxQjp80/s1600/miguela.jpg')"></div>
       <div class="album-disc-label">
-        <span class="album-disc-title">Truque</span>
+        <span class="album-disc-title">Miguela - Silly</span>
       </div>
     </div>
 
     <div class="album-cover">
-      <img alt="album cover" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhueUOXeiaLB3acxUuQvbbAo8jB8MSmqSNGaiH9yHpc0JKil9KJlyAoHkO9e_s6jTelfgt9ERDtatR9Y952hLQ4fR4Cc0SQbbpQ2jze_jRB8ywiq5owPewtuogrEmNOabS_Q9PjNX3t9ZUK4XQUrYAsf1-TedGIQedVBEsGdbuYlZkk0Wp5Z6RY3NkXR6w/s500/truue.png" />
+      <img alt="album cover" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR94Cf1PAw2iPGu0N4aLERuvZZZg57u3pdeuflqJndhMgvFLo-SdBmvPtKtEeaYvdR9hSzDzUhGZdaxm9av2Cl7yUh5f0YSYxgiJYGRCjPMNp11bwdMGU1NQHZ0bCIhUbw55jtyOMgH8SAdZ-s19Z4ONDrVBOPkiwTsAUfK2YPfRLvufuIrItpJxQjp80/s1600/miguela.jpg" />
     </div>
 
     <span class="album-hint">clique para abrir</span>
@@ -18,19 +19,24 @@
   <!-- TRACKLIST (oculta até clicar) -->
   <div class="tracklist-wrap">
     <ol class="tracklist">
-      <li>Dimensão</li>
-      <li>Fundo do Poço</li>
-      <li class="fav">Chorar na Boate</li>
-      <li>Quatro da Manhã</li>
-      <li class="fav">Ar da Sua Graça</li>
-      <li class="fav">Podre</li>
-      <li>Eu Destruo</li>
-      <li>Truque</li>
-      <li>Ideia Merda</li>
-      <li class="fav">Dizer Adeus</li>
-      <li class="fav">Quero Acreditar</li>
-      <li>Segunda Dimensão</li>
+  <li>Intro <span class="tracklist-minutes">01:21</span></li>
+  <li>Encontrar <span class="tracklist-minutes">02:51</span></li>
+  <li>Silêncio <span class="tracklist-minutes">02:58</span></li>
+  <li>Coisas Fracas <span class="tracklist-minutes">02:52</span></li>
+  <li>Disforma <span class="tracklist-minutes">02:44</span></li>
+  <li>No Que Procurei <span class="tracklist-minutes">03:05</span></li>
+  <li>Solitude <span class="tracklist-minutes">02:02</span></li>
+  <li>Família - Interlúdio <span class="tracklist-minutes">00:27</span></li>
+  <li>Herança <span class="tracklist-minutes">02:59</span></li>
+  <li>Cavalo à Solta <span class="tracklist-minutes">03:57</span></li>
+  <li>Inquietação <span class="tracklist-minutes">02:26</span></li>
+  <li>Água Doce <span class="tracklist-minutes">03:19</span></li>
+  <li>Nunca <span class="tracklist-minutes">05:20</span></li>
+  <li>Ai Se Eu Morrer - Interlúdio <span class="tracklist-minutes">01:36</span></li>
+  <li>Fora Do Meu Quarto <span class="tracklist-minutes">04:06</span></li>
+  <li>Vento Forte <span class="tracklist-minutes">03:39</span></li>
     </ol>
   </div>
 
 </div>
+

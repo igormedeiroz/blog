@@ -4,7 +4,7 @@
   "categorias": [
     {
       "id": "desenvolvimento-pessoal",
-      "nome": "Desenvolvimento pessoal",
+      "nome": "Desenvolvimento",
       "icone": "♧",
       "metas": [
         {
@@ -48,7 +48,7 @@
     },
     {
       "id": "saude-bem-estar",
-      "nome": "Saúde e bem-estar",
+      "nome": "Saúde",
       "icone": "✿",
       "metas": [
         {
@@ -160,7 +160,7 @@
     },
     {
       "id": "carreira-estudos",
-      "nome": "Carreira e estudos",
+      "nome": "Carreira",
       "icone": "✎",
       "metas": [
         {
@@ -206,7 +206,7 @@
     },
     {
       "id": "familia-relacionamentos",
-      "nome": "Família e relacionamentos",
+      "nome": "Relacionamentos",
       "icone": "♡",
       "metas": [
         {
@@ -261,7 +261,7 @@
     },
     {
       "id": "lazer-experiencias",
-      "nome": "Lazer e experiências",
+      "nome": "Experiências",
       "icone": "✦",
       "metas": [
         {
@@ -416,7 +416,7 @@
     },
     {
       "id": "organizacao-rotina",
-      "nome": "Organização e rotina",
+      "nome": "Rotina",
       "icone": "▦",
       "metas": [
         {
@@ -495,7 +495,7 @@
     },
     {
       "id": "projetos-criativos-autorais",
-      "nome": "Projetos criativos e autorais",
+      "nome": "Projetos",
       "icone": "✧",
       "metas": [
         {

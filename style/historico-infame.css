@@ -834,3 +834,35 @@ sup a{
 .post pre::-webkit-scrollbar{ height:3px; }
 .post pre::-webkit-scrollbar-thumb{ background:var(--cor-borda); border-radius:3px; }
 .post pre::-webkit-scrollbar-track{ background:transparent; }
+
+
+/* -----------------------------------------------------------------------------
+   06.  PERGUNTAS E RESPOSTAS 
+   -------------------------------------------------------------------------- */
+   
+.conteudo-tag {
+  counter-reset: numero-pergunta;
+}
+
+.pergunta-tag {
+  counter-increment: numero-pergunta;
+  margin: 22px 0;
+}
+
+.titulo-pergunta {
+  color: var(--cor-titulo);
+  font-weight: 600;
+  margin: 0 0 7px;
+}
+
+.titulo-pergunta::before {
+  content: counter(numero-pergunta, decimal-leading-zero) ". ";
+  color: var(--cor-link);
+}
+
+.resposta-tag {
+  color: var(--cor-texto);
+  margin: 0;
+  padding-left: 15px;
+  border-left: 2px solid var(--cor-borda);
+}

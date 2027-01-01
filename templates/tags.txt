@@ -1,0 +1,33 @@
+
+<!-- EXEMPLO DE UTILIZAÇÃO -->
+
+<div class="conteudo-tag">
+
+  <div class="pergunta-tag">
+    <p class="titulo-pergunta">
+      Como descreverias o teu ano em três palavras?
+    </p>
+    <p class="resposta-tag">
+      A tua resposta aqui.
+    </p>
+  </div>
+
+  <div class="pergunta-tag">
+    <p class="titulo-pergunta">
+      Qual foi o melhor momento do ano?
+    </p>
+    <p class="resposta-tag">
+      A tua resposta aqui.
+    </p>
+  </div>
+
+  <div class="pergunta-tag">
+    <p class="titulo-pergunta">
+      Qual foi a tua maior conquista?
+    </p>
+    <p class="resposta-tag">
+      A tua resposta aqui.
+    </p>
+  </div>
+
+</div>

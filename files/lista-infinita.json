@@ -9,9 +9,9 @@
     "Experiências",
     "Cultura",
     "Desenvolvimento Pessoal",
-    "Criatividade e Hobbies",
+    "Criatividade",
     "Casa",
-    "Site e Blog",
+    "Digital",
     "Outros"
   ],
   "tags": [
@@ -30,7 +30,7 @@
       "id": 2,
       "titulo": "Criar botão de like",
       "descricao": "Criar o meu próprio sisteminha de likes",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": ["101"]
     },
@@ -166,7 +166,7 @@
       "id": 19,
       "titulo": "Publicar o meu livro de textos e colagens",
       "descricao": "Finalizar, organizar e publicar o meu livrinho de textos e colagens.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -174,7 +174,7 @@
       "id": 20,
       "titulo": "Pintar um quadro para a sala",
       "descricao": "Criar uma pintura original para decorar a sala.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -182,7 +182,7 @@
       "id": 21,
       "titulo": "Fazer um autorretrato",
       "descricao": "Criar um autorretrato utilizando uma técnica artística à minha escolha.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -198,7 +198,7 @@
       "id": 23,
       "titulo": "Fazer um vlog com recortes do mês",
       "descricao": "Criar um vídeo mensal reunindo pequenos momentos, imagens e acontecimentos do mês.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -222,7 +222,7 @@
       "id": 26,
       "titulo": "Criar um álbum de fotografias",
       "descricao": "Selecionar, organizar e reunir fotografias num álbum físico ou digital.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -230,7 +230,7 @@
       "id": 27,
       "titulo": "Criar um stop-motion",
       "descricao": "Produzir um pequeno filme utilizando a técnica de stop-motion.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -238,7 +238,7 @@
       "id": 28,
       "titulo": "Recriar uma fotografia famosa",
       "descricao": "Escolher uma fotografia icónica e recriá-la com uma interpretação própria.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -246,7 +246,7 @@
       "id": 29,
       "titulo": "Criar uma fonte manuscrita própria",
       "descricao": "Desenvolver uma tipografia baseada na minha própria caligrafia para utilizar nos meus projetos.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -294,7 +294,7 @@
       "id": 35,
       "titulo": "Começar uma coleção de peças de cerâmica",
       "descricao": "Escolher e adquirir peças de cerâmica especiais para construir uma coleção pessoal.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -414,7 +414,7 @@
       "id": 50,
       "titulo": "Criar uma caixa de memórias",
       "descricao": "Reunir fotografias, cartas, bilhetes e pequenos objetos que representem momentos importantes da minha vida.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -438,7 +438,7 @@
       "id": 53,
       "titulo": "Participar numa aula de pintura",
       "descricao": "Experimentar uma aula de pintura e explorar diferentes técnicas artísticas.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -534,7 +534,7 @@
       "id": 65,
       "titulo": "Fazer um workshop de fabricação de joias",
       "descricao": "Participar num workshop para aprender técnicas de joalharia e produzir uma peça original.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -542,7 +542,7 @@
       "id": 66,
       "titulo": "Aprender a fazer vitrais",
       "descricao": "Aprender técnicas de corte, composição e montagem de vidro colorido para criar uma peça artística em vitral.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -558,7 +558,7 @@
       "id": 68,
       "titulo": "Treinar maquiagem 30 vezes",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -598,7 +598,7 @@
       "id": 73,
       "titulo": "Sortear 3 atividades da página de /prompts",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -606,7 +606,7 @@
       "id": 74,
       "titulo": "Criar página de sobre e home page",
       "descricao": "",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": ["101"]
     },
@@ -614,7 +614,7 @@
       "id": 75,
       "titulo": "Fazer encadernação dos três volumes do Senhor dos Anéis",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -622,7 +622,7 @@
       "id": 76,
       "titulo": "Criar uma zine digital",
       "descricao": "",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": ["101"]
     },
@@ -630,7 +630,7 @@
       "id": 77,
       "titulo": "Arrumar stationary station para facilitar a criação",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -638,7 +638,7 @@
       "id": 78,
       "titulo": "Comprar cartas na feira da ladra",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -646,7 +646,7 @@
       "id": 79,
       "titulo": "Fazer uma zine",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -686,7 +686,7 @@
       "id": 84,
       "titulo": "Construir um layout atemporal",
       "descricao": "Para que eu consiga só ir adicionando novos temas e poucas alterações.",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": ["101"]
     },
@@ -742,7 +742,7 @@
       "id": 91,
       "titulo": "Fazer uma ilustração digital",
       "descricao": "",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -838,7 +838,7 @@
       "id": 105,
       "titulo": "Fazer backup completo do blog e fotos",
       "descricao": "Salvar o blog e o arquivo de fotos em dois lugares diferentes.",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": ["101"]
     },
@@ -846,7 +846,7 @@
       "id": 106,
       "titulo": "Arquivar e organizar rascunhos antigos do blog",
       "descricao": "Publicar ou apagar de vez os rascunhos parados.",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": []
     },
@@ -910,7 +910,7 @@
       "id": 114,
       "titulo": "Criar um caderno de receitas favoritas à mão",
       "descricao": "Registar num caderno físico as receitas que mais gosto.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -918,7 +918,7 @@
       "id": 115,
       "titulo": "Fazer um diário de bordo ilustrado",
       "descricao": "Registar uma viagem ou um fim de semana num caderno ilustrado.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -934,7 +934,7 @@
       "id": 117,
       "titulo": "Fazer carimbos artesanais",
       "descricao": "Fazer carimbos em linogravura ou borracha para assinar cartas e livros.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": ["101"]
     },
@@ -942,7 +942,7 @@
       "id": 119,
       "titulo": "Revelar um rolo de filme fotográfico",
       "descricao": "Fazer um ensaio analógico ou a preto e branco e emoldurar a melhor foto.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -950,7 +950,7 @@
       "id": 121,
       "titulo": "Escrever uma retrospectiva em 2027, 2028 e 2029",
       "descricao": "Publicar um balanço de fim de ano em cada ano do desafio.",
-      "categoria": "Site e Blog",
+      "categoria": "Digital",
       "concluido": false,
       "tags": []
     },
@@ -1062,7 +1062,7 @@
       "id": 139,
       "titulo": "Fazer um álbum de amostras de cores e texturas",
       "descricao": "Fotografar ou colar recortes de uma única paleta de cores durante um mês.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -1070,7 +1070,7 @@
       "id": 140,
       "titulo": "Escrever 500 palavras por dia durante 14 dias",
       "descricao": "Sem editar nem julgar enquanto escreve.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -1078,7 +1078,7 @@
       "id": 141,
       "titulo": "Criar um pôster ou capa de livro imaginária",
       "descricao": "Para uma história que ainda não existe.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -1086,7 +1086,7 @@
       "id": 142,
       "titulo": "Fazer colagem ou ilustração só com sobras",
       "descricao": "Usar recortes de embalagens, bilhetes, envelopes usados e jornais.",
-      "categoria": "Criatividade e Hobbies",
+      "categoria": "Criatividade",
       "concluido": false,
       "tags": []
     },
@@ -1249,6 +1249,14 @@
       "categoria": "Desenvolvimento Pessoal",
       "concluido": false,
       "tags": []
+    },
+    {
+      "id": 165,
+      "titulo": "Fazer um desafio que dure 30 dias",
+      "descricao": "",
+      "categoria": "Criatividade",
+      "concluido": false,
+      "tags": ["101"]
     }
   ]
 }

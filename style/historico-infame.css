@@ -866,3 +866,32 @@ sup a{
   padding-left: 15px;
   border-left: 2px solid var(--cor-borda);
 }
+
+
+/* BOTÃO PARA COPIAR A TAG */
+
+.botao-copiar-tag {
+  display: block;
+  margin: 25px auto;
+  padding: 9px 18px;
+  background: var(--cor-superficie);
+  color: var(--cor-texto);
+  border: 1px solid var(--cor-borda);
+  font-family: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.botao-copiar-tag:hover {
+  background: var(--cor-titulo);
+  color: var(--cor-contraste);
+  border-color: var(--cor-titulo);
+}
+
+.mensagem-copia-tag {
+  text-align: center;
+  color: var(--cor-texto-suave);
+  font-size: 11px;
+  margin-top: 8px;
+}

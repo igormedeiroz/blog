@@ -31,3 +31,16 @@
   </div>
 
 </div>
+
+<div style="text-align:center;">
+
+  <button
+    type="button"
+    class="botao-copiar-tag"
+    onclick="copiarPerguntasTag(this)">
+    ♡ Copiar perguntas
+  </button>
+
+  <p class="mensagem-copia-tag" aria-live="polite"></p>
+
+</div>
